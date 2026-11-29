@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-11-28 07:00 UTC",
+  "updated_at": "2026-11-29 06:58 UTC",
   "articles": [
+    {
+      "id": "e04f2a76fdbe4ceeedd6",
+      "title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "title_zh": "AI data center developer Lian plans $500m IPO in London, UK",
+      "summary_zh": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-29",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/"
+    },
+    {
+      "id": "24f6da588066c6c11306",
+      "title": "Construction begins on AI data center for Leipzig University, Germany",
+      "title_zh": "Construction begins on AI data center for Leipzig University, Germany",
+      "summary_zh": "Facility being constructed at Alte Messe",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-28",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/"
+    },
+    {
+      "id": "2282f808a2ee5433a17b",
+      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "title_zh": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "summary_zh": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-28",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/"
+    },
+    {
+      "id": "91c026ea101f4af453df",
+      "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+      "title_zh": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+      "summary_zh": "The infrastructure layer nobody measures until it fails",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-28",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/"
+    },
+    {
+      "id": "fcc3737d1f61c4fda32d",
+      "title": "Sponsored: When batteries fail, can data centers contain the fire?",
+      "title_zh": "Sponsored: When batteries fail, can data centers contain the fire?",
+      "summary_zh": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-28",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/"
+    },
+    {
+      "id": "af326ff7e36286b45cf5",
+      "title": "Polyimide Separator Film Market To 2035: EV Safety and Grid Storage Drive Growth - News and Statistics - IndexBox",
+      "title_zh": "Polyimide Separator Film Market To 2035: EV Safety and Grid Storage Drive Growth - News and Statistics - IndexBox",
+      "summary_zh": "Polyimide Separator Film Market To 2035: EV Safety and Grid Storage Drive Growth - News and Statistics IndexBox",
+      "source": "Google News - UPS power",
+      "published": "2026-11-28",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0lJVDRNNUJ3OUw2dEN4RUpOMTdhRHBIMFpWSnppRHZja1hEcHBUQU9mLWd1RE9zZU9MX3BVWmdETGJCSVFxaFI5THpLY3pKdkNJUWJwYmxMOEQzcW05WlphYk5KMzlnbXAtTWEyQXVnRWJ1Sjk4S2NWN3hHVVVpV1EtMmdwTzFKQTdJb1VTUUxBVFNMNks2b2xBM2tkWEI4ajJ3TlJVc3VZODhVQi05bjZGeDBKUUtFS0xCaHhMUkpuYlo2Y2JaNE9R?oc=5"
+    },
     {
       "id": "dc5e3d59f1a54b015984",
       "title": "Google to fund Ohio Grid upgrades to expand transmission capacity - W.Media",
@@ -180,6 +252,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/news/helios-solar-and-galaxy-venus-data-center-sign-mou-to-explore-solar-supply-for-data-center-in-perak-malaysia/"
+    },
+    {
+      "id": "e87ad27f18fbf6fa5549",
+      "title": "Vertiv adds 800 VDC systems for AI data centres - DataCentreNews UK",
+      "title_zh": "Vertiv adds 800 VDC systems for AI data centres - DataCentreNews UK",
+      "summary_zh": "Vertiv adds 800 VDC systems for AI data centres DataCentreNews UK",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-11-27",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEtbXM3dDRQSURtaGMtWTdUWkRreF9ZMG5wcXVZbG1EN29wZm85c1EwU2RGRG16dS16QWVyT0Y2R0Vlbm9BWlNaaWlpcFVwM1pqX1hmVzlJVGdXVl9FNlN4amM5MWIzMmdsWi04RUNkS05NTXA4aVRnWDFkZ3hPWDVKRC1mUQ?oc=5"
     },
     {
       "id": "b92abd84e62e7a90c97a",
@@ -432,6 +516,30 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFpTVkxjMDZ0QU10bmZzNTgxWlgzeXBaWmpRWWk1UXdkV2lnSTBFM2Y4QUhRSUpaYjRodEd3OXkxaG5WTDkyUWNtanc3V0ROY0VjSHNQZHRWMUlHbDFzenE2LXpta3R4aDVieGhrekJMZVBWSXhFYmhSSVQ5R0ZkLVlOZVZZV2NOcjRxTmVjN2N1ejNsUG1JSlBmUFZGdVItaXV1aW9jZldpaG0yOWxxUmdmX2dKN2Y4aUFMWTA0NA?oc=5"
+    },
+    {
+      "id": "99b439fe8095d6b4ad00",
+      "title": "Top Data Center Power Management Platforms in 2026: AI Infrastructure Projects, Major Customers and Energy Efficiency Challenges - InfotechLead",
+      "title_zh": "Top Data Center Power Management Platforms in 2026: AI Infrastructure Projects, Major Customers and Energy Efficiency Challenges - InfotechLead",
+      "summary_zh": "Top Data Center Power Management Platforms in 2026: AI Infrastructure Projects, Major Customers and Energy Efficiency Challenges InfotechLead",
+      "source": "Google News - UPS power",
+      "published": "2026-11-26",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSVRwWHZFZDZaSUZfQ1pIMUhra0tOQU1YbWdhOTUxNENoV2R2WTE0YUtSc1hjN241VW1XRmpEOGszZGhSenlZS1pfNDZpWXlUTUFkcW16MlFLa25WTGxFRk5Yb1d1TVUtWDlDUkJILTRDelFaQkxQa2VobnF2cWNuSkxEZHdQNlVyczFNMmtiY0pWRmY2enp2b0VfeER1dGViWXNmSmFLZk11Tm9ISzIxbzVtRF9jdHJmNU5XTEdNek54MzVYSWgwSXoyRms2b054Q2M4ZlNPRXZCV0QwZjlobWlTUENZQ0U1ZW9raF9lWU5lVS1Yei0wekNhb2dsd9IBhgJBVV95cUxQbE82T1lfWWhTOFNVTHJuQ1REUGtiOUtQQjFZaDVianZmcWFtZk9yR2ZFNFp6MDg4Z2hydG9ZbkpIYlNHb3JzcGRBUXFCbGNZVHJwRnh6cmJBV0RVSDhWSVZuN1R6Wm5yb0Ewcng1Z2RBTGxkUnVraUxBWnB5LVVVc2VnUnF4OVhfU0w0N0R2b1BNcGotR2IyYjY5UU0yQmJPejNidVVBdWJYLWdSX1lyblJXRkNKVWp5M05aTzgwMWYyWFFTRG9ncWhnTFB1Z1AxOFBiT2ttTWlBNkFIeTNWbUdrRlgwX19yeFdoa2V0SmpTLVhQZnptb0NuVVpOT1lHc2hJaUxB?oc=5"
+    },
+    {
+      "id": "c4aa4329673c15b37e13",
+      "title": "Vertiv Unveils 800 VDC Power Systems to Meet the Soaring Energy Demands of AI Data Centers - Indianweb2.com",
+      "title_zh": "Vertiv Unveils 800 VDC Power Systems to Meet the Soaring Energy Demands of AI Data Centers - Indianweb2.com",
+      "summary_zh": "Vertiv Unveils 800 VDC Power Systems to Meet the Soaring Energy Demands of AI Data Centers Indianweb2.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-11-26",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV21EdzdtRkUwcVJsTjYtaXY2NlVKR1VvMjQ1cjdCRWVKQkEyeGoxcHZWMHJ1b1JQVXBiTUpOLW9KZzlGUU5TZ0czbUZES2EzV2lodVVLZDkxYXFiTFF6QVBhWmJoQWYxNnFBWnBXenY4cmNlZ0tHT1RiRFIzcnZFelAwaHNiZw?oc=5"
     },
     {
       "id": "7a60b0ec61bb85a44672",
