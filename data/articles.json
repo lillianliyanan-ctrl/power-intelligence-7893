@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 06:58 UTC",
+  "updated_at": "2026-11-30 07:23 UTC",
   "articles": [
     {
       "id": "e04f2a76fdbe4ceeedd6",
@@ -12,6 +12,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/"
+    },
+    {
+      "id": "eec493a899364b1880fe",
+      "title": "CloudPe launches cloud region in Noida, India",
+      "title_zh": "CloudPe launches cloud region in Noida, India",
+      "summary_zh": "Hosted in Yotta's data center",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-29",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/"
     },
     {
       "id": "24f6da588066c6c11306",
