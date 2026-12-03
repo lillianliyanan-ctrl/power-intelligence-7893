@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-02 08:13 UTC",
+  "updated_at": "2026-12-03 08:18 UTC",
   "articles": [
+    {
+      "id": "453039b9a3a92b496adb",
+      "title": "Sponsored: Why \"AI-ready\" batteries can't be judged on runtime alone",
+      "title_zh": "Sponsored: Why \"AI-ready\" batteries can't be judged on runtime alone",
+      "summary_zh": "As AI reshapes data center power demands, CSB's Tong Xu argues that runtime is no longer enough to prove a UPS battery is fit for purpose",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/why-ai-ready-batteries-cant-be-judged-on-runtime-alone/"
+    },
+    {
+      "id": "16e0e02fd32d8838daeb",
+      "title": "Exoscale launches cloud region in Spain in partnership with Adam",
+      "title_zh": "Exoscale launches cloud region in Spain in partnership with Adam",
+      "summary_zh": "A1 Digital launches its Spanish node at Adam data center in Madrid",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/exoscale-opens-cloud-region-in-spain-with-1-ms-latency-in-partnership-with-adam/"
+    },
     {
       "id": "3b3baaeedfab9493a423",
       "title": "Why Is the Data Center Battery Energy Storage Market Becoming - openPR.com",
@@ -36,6 +60,126 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemNIM3R3bWxCU1FRVFFEWkdXQnFkR2ZQS2hlNG5RN1JoQm9YaEJiSC1YRkZpYmJWeHZRTVhMS21lREFrTHBXWmljOS12VU1HaV9reTBCbnhFLVBEbWJJYnRLXzF0Q0JXU3RzT1VZOXNVWkpwcjB3a3Vwc1praTNEMUlaNVhsOWF4VndQM2lYRkl0dDk2dWFGbGZ2UkVERjhJQUQ5WU5TNWFMS3dkQnpEOWs5eDN3Sk51eDVQSUwxUGZxSVpsekw5NG10blFDWGxPd3dja3BRQzJGTjhnc053aE9R0gHnAUFVX3lxTE10WDhuWVBKWTVObDl0UFFBWFc1NTFZekxOV0lZT05IRElaU29PVEhxYUNTSklDQVJYc3EyaEJLV2E3Z0pPb0dHMld1OVNfY0R5MVFMQ3YxdWhnazlmNEVTUDlPcFBrMmE3alhVbDdIaV95OUxXM01aanBmaVQtaXJOZlpQckVaQ295TXVoUTlqUUxuR2tqZXJFcWRjNXdYQ1dCUC0tSkx0cFVITlh6ZmFiMENvaDVyRkdUZmo4em9rZkxHVTVEVXlDV3k2SHNBWnFlaUwza2JLUjJFV2gyWVQ3WkFSQVd3OA?oc=5"
+    },
+    {
+      "id": "1248fe29b9ca9a0f181f",
+      "title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+      "title_zh": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+      "summary_zh": "Sign 15-year PPA with unnamed frontier AI lab",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/"
+    },
+    {
+      "id": "8263f568021490d75807",
+      "title": "Vertical Data announces Swedish data center sale and planned expansion into Canada",
+      "title_zh": "Vertical Data announces Swedish data center sale and planned expansion into Canada",
+      "summary_zh": "Sale is to a joint venture between its subsidiary and an unnamed third party",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/vertical-data-announces-swedish-data-center-sale-and-planned-expansion-into-canada/"
+    },
+    {
+      "id": "db65ddcaed708f97ecbd",
+      "title": "Sponsored: The big data center energy debate: A balanced perspective",
+      "title_zh": "Sponsored: The big data center energy debate: A balanced perspective",
+      "summary_zh": "As AI accelerates demand for digital infrastructure, data centers are facing growing scrutiny. But could the industry also help address some of the energy challenges it is accused of creating?",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-big-data-center-energy-debate-a-balanced-perspective/"
+    },
+    {
+      "id": "63fbdb27d47b2b8a23f2",
+      "title": "Why better storage technology does not automatically lead to data center adoption",
+      "title_zh": "Why better storage technology does not automatically lead to data center adoption",
+      "summary_zh": "The importance of repeatability",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-better-storage-technology-does-not-automatically-lead-to-data-center-adoption/"
+    },
+    {
+      "id": "8b6e585f38ba7ceea5c3",
+      "title": "T5 spin-out EverOn DCS partners with Qlevr on Edge data centers across US",
+      "title_zh": "T5 spin-out EverOn DCS partners with Qlevr on Edge data centers across US",
+      "summary_zh": "Companies planning 5MW development in Idaho",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/t5-spin-out-everon-dcs-partners-with-qlevr-on-edge-data-centers-across-us/"
+    },
+    {
+      "id": "603cc5c293c1571cc3c0",
+      "title": "US data center companies struggling to fill technician vacancies - report",
+      "title_zh": "US data center companies struggling to fill technician vacancies - report",
+      "summary_zh": "More than a third of job listings remain live for 100+ days",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/us-data-center-companies-struggling-to-fill-technician-vacancies-report/"
+    },
+    {
+      "id": "4f2ba33e795b176f45bd",
+      "title": "ViaWest Group purchases 11MW data center in Scottsdale, Arizona",
+      "title_zh": "ViaWest Group purchases 11MW data center in Scottsdale, Arizona",
+      "summary_zh": "In partnership with Mancal Properties",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-02",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/viawest-group-purchases-11mw-data-center-in-scottsdale-arizona/"
+    },
+    {
+      "id": "f9f3b5186142d7468526",
+      "title": "Vertiv at 10: Building AI Data Centre Power and Cooling - Data Centre Magazine",
+      "title_zh": "Vertiv at 10: Building AI Data Centre Power and Cooling - Data Centre Magazine",
+      "summary_zh": "Vertiv at 10: Building AI Data Centre Power and Cooling Data Centre Magazine",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-02",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzhGbGxwTE84STVxNllKdGhNSG5XMDZYMEtIbFE2WFI4SE9aWFJmNmZTaW1QbWx5YUdWLXpfcVRlRDBrVFNOU2s1Mkc4dTJRVnV5N2hpc0M5TTRCY0VDUUo1VjJjT3lqQUZhSFk0T0lyWTJ0bEdJVldCZXZFaTgtbThvODJmWl9EeDRrdV82WUhsLURL?oc=5"
+    },
+    {
+      "id": "b1498bba9e5558a07f83",
+      "title": "Flex at Goldman Sachs conference: Axiom bets on power shift - Investing.com",
+      "title_zh": "Flex at Goldman Sachs conference: Axiom bets on power shift - Investing.com",
+      "summary_zh": "Flex at Goldman Sachs conference: Axiom bets on power shift Investing.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-02",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXluQXJIc2plRXNXZV9mTXZjeGcwaTRkLWFVSWJMcTBESURzX1FHSG1fbndaOVg3eXFGYWdPOG9kVXE1bzVQb3BUMi1XcWxqLXZUWE54Z3RfQVdWMnhiUmRvdnNsTURKREsyZFlEMXFjaGVMV3BvQS16Xy1Ea1RGY0huLVBSTnJKeEFxalZWY3VLbXhQRnZTSC1mdzc1V2NlQ3hVblhlT3V3Y0hyZEJLVmJCZFc?oc=5"
+    },
+    {
+      "id": "9c9337e0f5fe44f6e756",
+      "title": "Vertiv Drops 14% in a Month: Should You Buy the Stock on the Dip? - TradingView",
+      "title_zh": "Vertiv Drops 14% in a Month: Should You Buy the Stock on the Dip? - TradingView",
+      "summary_zh": "Vertiv Drops 14% in a Month: Should You Buy the Stock on the Dip? TradingView",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-02",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM290WTRLLS03SGVJZnB3NHpseF9rMWFoYzE2VmZBdjR1SjZlZDhjN2lKUGQ3MjQ1VTRPdkE4R18xUm03amx3VWQwMDdrMDJEekYxZXhPQUN5TXN1X1ROc1BwTkZWN3owY3J4WFNFamFucVNCYWJiM3BYNi1LMTJRREtSVHU1T21HQ0hoOGFQVGI5RThPaGhxdFprb0EyanNoeXFCVHUxSlBOVUN0dVgwWi01VGUyNHZGNFE?oc=5"
     },
     {
       "id": "726a68eeae57f7fff014",
@@ -242,6 +386,18 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3J1SFFFdU51WXFuLWxiZXBITDF4SWhfTmR1ZWpiSUQzLU5WbkdFZHJXakhCeWhEcy1PTXlrNm40RmxHUU95Q1IwMEtMMHdnZlB3SnBUNTZ2dlRDR0NYSDk5dVhKdHlRYklHbDFKeTJ5ak5LYjdfajlFc3p2bDA4QVZUMkVUeHBaSXo0ckE1X1JVVUxleXhKaU1hUWhkUzN6TTZWcXk4amg?oc=5"
     },
     {
+      "id": "2cab73950a17a8075a73",
+      "title": "Vertiv Marks 10 Years, Builds for the Next Era of AI Infrastructure - TradingView",
+      "title_zh": "Vertiv Marks 10 Years, Builds for the Next Era of AI Infrastructure - TradingView",
+      "summary_zh": "Vertiv Marks 10 Years, Builds for the Next Era of AI Infrastructure TradingView",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-01",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVNvcjI1V1ppYUZITnlfY09Na0VMYW4tQTlLaENrMVRKRlIwdnFwamEwdUFoakY3MWYwUlZQd0N4anhPZFc2bDEtRVZZbzVKSzNhbjNzMzk3amUwRk1wMk4tNkl2dWFsd0NSOG5wTEoyMHMtTnJVVXdzV243QTBsWWRSSXVRQjEycWNobFkwVXNEc3plSEhwSlB5bGNvNmpWa2N5VHRFZlJxN1dZMzJ6V1dPVmdFdnVsNnEweUYyNFhhQzRYZEE?oc=5"
+    },
+    {
       "id": "a0b2d303012c4933c1c0",
       "title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
       "title_zh": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
@@ -420,6 +576,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTZQZ0R3M3lJRmNqZFQzOXY0LWJvUWQ1MWJYYjlFbmtUeGkwTWZDNk5NRHRRSHBqZGtWTENtbHRVeGZWeFNYODBCTHJUdGdZazBKeUZETVBycUJhZEJ1azJUYklMWm85YWwxVkoxZnFfd3JYVkNHeE5DMVVldW5xa3paV0JTbFVFZVpENnZFWDRoRy1VWGFiQVlwYw?oc=5"
+    },
+    {
+      "id": "a75b6ce77ecbeede5635",
+      "title": "Winning the AI race starts with cooling - Data Centre Solutions",
+      "title_zh": "Winning the AI race starts with cooling - Data Centre Solutions",
+      "summary_zh": "Winning the AI race starts with cooling Data Centre Solutions",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-11-30",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnpMTmxpUzFZdm9VX01JbHVvckotSUcyS2dUUEJVMDdoZ0JiSk5JbWRuU1N5UmhJUVlmdlU5bTJhenJuNm1vWFN1ZXE5cmF6b2dCMHBPMFY4UGRweDVXR3QzSjdzV2YwMW13T0lVTmNwbUxzQU5vYVZ6YTg1UXNaQ01nTHkxSXhvWUNRTjQ3Y3U2dFJC?oc=5"
     },
     {
       "id": "e04f2a76fdbe4ceeedd6",
@@ -696,6 +864,30 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEtbXM3dDRQSURtaGMtWTdUWkRreF9ZMG5wcXVZbG1EN29wZm85c1EwU2RGRG16dS16QWVyT0Y2R0Vlbm9BWlNaaWlpcFVwM1pqX1hmVzlJVGdXVl9FNlN4amM5MWIzMmdsWi04RUNkS05NTXA4aVRnWDFkZ3hPWDVKRC1mUQ?oc=5"
+    },
+    {
+      "id": "043b7c50fc3ac3037870",
+      "title": "Vertiv expands 800 VDC portfolio to rack, pod, and data hall levels - Data Centre Solutions",
+      "title_zh": "Vertiv expands 800 VDC portfolio to rack, pod, and data hall levels - Data Centre Solutions",
+      "summary_zh": "Vertiv expands 800 VDC portfolio to rack, pod, and data hall levels Data Centre Solutions",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-11-27",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1RCdUE4SUhOUlFOVVJMdU9xdnJvUTVta1FMTUFUNUwtUlp6OWJiRzlXWmY5cTFkblhXV1pxN25NVkppT0JEMi1vcnpTY3doRDNSZm5DQ0t3aXk2aF92LXQ4bkxLZHRoSTUyRk5CZmF4TzlpVHhvYWFfblYzY2M4YmxaazJSYWhsVTFlcmVQQjFKZ29JWU0tUXBSRmdmdDc0b0k3ajdrV2o0SUNVa1NGcUdTUlM3dw?oc=5"
+    },
+    {
+      "id": "3fe6044ccb2e47e47a3a",
+      "title": "Aon launches surety program to ease data centre grid-connection costs - Data Centre Solutions",
+      "title_zh": "Aon launches surety program to ease data centre grid-connection costs - Data Centre Solutions",
+      "summary_zh": "Aon launches surety program to ease data centre grid-connection costs Data Centre Solutions",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-11-27",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHJzbXV0eFNXenJHUmJtZ29wVXNLc3JZOHhULWVWZmItNDNMay10cFRmZTQwdXFxSHg1Y25RS2l6alU3VTV3WDlCaHVNT1dWcTgtUXppTGp6NTFIQW9sM0dMU2dud0dlYmkzOFRsczZzLTllNVRiTFdRcjNsMlByR0FwOEU4Zm5BaXAzUlhMS1VwSVY2RTJoMElVR2NyTHkxclB1UTZReTRGMUdIYTNmelpRUmluRVdGNkdr?oc=5"
     },
     {
       "id": "b92abd84e62e7a90c97a",
