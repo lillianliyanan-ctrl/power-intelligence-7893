@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:18 UTC",
+  "updated_at": "2026-12-04 07:08 UTC",
   "articles": [
     {
       "id": "453039b9a3a92b496adb",
@@ -24,6 +24,150 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/news/exoscale-opens-cloud-region-in-spain-with-1-ms-latency-in-partnership-with-adam/"
+    },
+    {
+      "id": "6ab5bf92fe9d6e28724a",
+      "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+      "title_zh": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+      "summary_zh": "State plans to tighten data center approval process",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/"
+    },
+    {
+      "id": "61fd9272ebe84c1ed187",
+      "title": "Munters acquires chiller optimization software provider Exergenics",
+      "title_zh": "Munters acquires chiller optimization software provider Exergenics",
+      "summary_zh": "Aussie firm develops optimization software for chiller plants in data centers",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/"
+    },
+    {
+      "id": "fce2d78052d5f7237fe0",
+      "title": "Sponsored: Cooling strategies for next-generation data centers",
+      "title_zh": "Sponsored: Cooling strategies for next-generation data centers",
+      "summary_zh": "Lessons from Pulp Fiction: Not just a McGuffin anymore",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group/"
+    },
+    {
+      "id": "b4934ac1cf643e7ef1f8",
+      "title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+      "title_zh": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+      "summary_zh": "Undisclosed funding part of vendor's Series C round",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/"
+    },
+    {
+      "id": "7be9b54537ce58c1b78e",
+      "title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+      "title_zh": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+      "summary_zh": "Companies to deploy GPU capacity for connectivity provider HDCO in Plano, Texas",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/"
+    },
+    {
+      "id": "3c79a34eccb9f187112c",
+      "title": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
+      "title_zh": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
+      "summary_zh": "Will support utilities in managing rising data center demand",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities/"
+    },
+    {
+      "id": "08677a474bfa8a3f79ff",
+      "title": "Data center integrity: Physical security for safeguarding the core",
+      "title_zh": "Data center integrity: Physical security for safeguarding the core",
+      "summary_zh": "A layered approach to safeguarding data center uptime, compliance, and critical assets, from the perimeter to the rack",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/data-center-integrity-physical-security-for-safeguarding-the-core/"
+    },
+    {
+      "id": "8c27b20767245d3f0ed2",
+      "title": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
+      "title_zh": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
+      "summary_zh": "Set to serve as a live test platform and customer reference site",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia/"
+    },
+    {
+      "id": "578e6f2d4cb177cf7b8f",
+      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+      "title_zh": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+      "summary_zh": "SB Energy in talks to borrow billions of dollars to support the data center’s build out",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/"
+    },
+    {
+      "id": "212f99afb0763251a7fa",
+      "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+      "title_zh": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+      "summary_zh": "Ofgem expected to provide a final decision on the plans in 2028",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-03",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/"
+    },
+    {
+      "id": "234db020680d14d1241c",
+      "title": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast - finance.biggo.com",
+      "title_zh": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast - finance.biggo.com",
+      "summary_zh": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast finance.biggo.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-03",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NOG1ycEplZDRseVpRQ2ZnWmowMlkxai1PaW9YdTNQdUdBc1VpbnJfYXlGMFh3UUdwX1hvR3pKOHdGc0hDZFhvcVY2ZzB1UnJaai1wanZCRUdXcWl4U3A0?oc=5"
+    },
+    {
+      "id": "39ac3f54641c1a496e48",
+      "title": "Volvo Penta offers modular power solutions for data centres - Data Centre Solutions",
+      "title_zh": "Volvo Penta offers modular power solutions for data centres - Data Centre Solutions",
+      "summary_zh": "Volvo Penta offers modular power solutions for data centres Data Centre Solutions",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-03",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0VISkFrTE0yaG81Rmk1R3ljWTFXVGlwbGhHMmhUazJRYk9GYl9TejR4alJzb3ZtaHNvRURXVFRkcERPU0M5NHMxYS13YnJFc29OS3RKbUQtbU43dGtRazFKOU9oV3Y3cHBjcGFuTUJ5VFFkSXBRX08xVzJRMDhON05OVW1hb1hsVjlfRWNmUm5VTGRDY2ItNG5aM2pYYjdlQ2c?oc=5"
     },
     {
       "id": "3b3baaeedfab9493a423",
@@ -180,6 +324,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM290WTRLLS03SGVJZnB3NHpseF9rMWFoYzE2VmZBdjR1SjZlZDhjN2lKUGQ3MjQ1VTRPdkE4R18xUm03amx3VWQwMDdrMDJEekYxZXhPQUN5TXN1X1ROc1BwTkZWN3owY3J4WFNFamFucVNCYWJiM3BYNi1LMTJRREtSVHU1T21HQ0hoOGFQVGI5RThPaGhxdFprb0EyanNoeXFCVHUxSlBOVUN0dVgwWi01VGUyNHZGNFE?oc=5"
+    },
+    {
+      "id": "f598eded8df64001d063",
+      "title": "The future of flexible power distribution for AI workloads - Data Centre Solutions",
+      "title_zh": "The future of flexible power distribution for AI workloads - Data Centre Solutions",
+      "summary_zh": "The future of flexible power distribution for AI workloads Data Centre Solutions",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-02",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYUxDcUdIVllCWGtLRnRKOVlmLXRSaDRYMEhhTk9tU0ZwbTRFaWc1RlZ3Z2tUM0V4a1hMVmwwVElXVWtIeElSZjFleWFvMTBVdHJVeDlOaGVoRWpYNVFYRVVxTGdRdTJhUXA0Yl9EZGNsSU5FUW1sQVgwSXZOVWhnX2hpM1M0UVppNGFiWDhjRGVFSU1JSWtDYVZibzljYnJ1U19TLWlFTXk2SG85TkE?oc=5"
     },
     {
       "id": "726a68eeae57f7fff014",
@@ -612,6 +768,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/"
+    },
+    {
+      "id": "df574228c2660a0a942b",
+      "title": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 - BigGo Finance",
+      "title_zh": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 - BigGo Finance",
+      "summary_zh": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 BigGo Finance",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-11-29",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsa0k0RFEzQldFYkZMdjUzNjhXVkdNeDJvUS03VU5UeWlJRmgtRzB0OE9uX1U5aGFvejUwQ0ZOcjZGUF9zbUNyLWZCc2o1aWd2b2hwQkRKd05odnllX2c5dlVBZnRjbVRZVEFzaHEwVXFBYzBHTkE?oc=5"
     },
     {
       "id": "24f6da588066c6c11306",
