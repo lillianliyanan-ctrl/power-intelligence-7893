@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-05 06:59 UTC",
+  "updated_at": "2026-12-06 06:59 UTC",
   "articles": [
+    {
+      "id": "f6b4f52ef8c768a46062",
+      "title": "Sponsored: Thermal triage: Not every watt needs intensive care",
+      "title_zh": "Sponsored: Thermal triage: Not every watt needs intensive care",
+      "summary_zh": "AI data centers produce varied heat grades. Using one facility water loop and setpoint wastes compressor energy and power, like admitting every ER patient to the ICU wastes critical care",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-05",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/"
+    },
+    {
+      "id": "227582a61a2a58d5eadf",
+      "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "title_zh": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "summary_zh": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-05",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/"
+    },
+    {
+      "id": "77a45db2982f3f69140e",
+      "title": "Sponsored: The progression of power",
+      "title_zh": "Sponsored: The progression of power",
+      "summary_zh": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-05",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/"
+    },
+    {
+      "id": "f82839b9b117e33477c0",
+      "title": "Circuit Breaker Panels Market To 2035: Data Center and Renewable Energy Demand Fuel Expansion - News and Statistics - IndexBox",
+      "title_zh": "Circuit Breaker Panels Market To 2035: Data Center and Renewable Energy Demand Fuel Expansion - News and Statistics - IndexBox",
+      "summary_zh": "Circuit Breaker Panels Market To 2035: Data Center and Renewable Energy Demand Fuel Expansion - News and Statistics IndexBox",
+      "source": "Google News - UPS power",
+      "published": "2026-12-05",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUm8welAzTDUxOV9OcTBtZXlBRGEzWUlkR0xVM3lvX3h3TlVJY0wxajN1N0o3b095UVY1eFVPLTltTHRjQ1dJUldkMnc2SGVlQnZCR21NT0Z3S3Z1R2xna3FzcEJCZzRFSGYtNHNaY3ZqMXJBWDdxQnlBalAyRGlyZzhzOEJRRDNnOFRTcVNqaDA4b2VIU1ZVOFdNMjliS0RTN0d4YUJkWm40WC1xY2dhTEQ4WG1XLUpNVzlwNmZLMEg1LUQ1MUstUDJFUmk5TG9BOFpIb3ZQSlRrbGYw?oc=5"
+    },
     {
       "id": "5dee8177c7990343da07",
       "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
@@ -338,6 +386,18 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeVlWaE9qRlA0NmhnRDlLbklBQ2ZOaTVOclNJSlBIUDhmOVhnb2hlYzk2Y0Z0MW9ub0hweFZOY0RwQTU2VGVmOGdkTkNHTmFWc1BMMjEzeUhjV29fNFhlS0ZfOG1sTzQ5RlNRdS1kZW92WlVUWnA4bnRWMzJIdmpuVEJLLXpMc0dOOElBSXNwblRoWWtra3ZUbmI3Wm4zaVZmaGhsTzBBdGZhRkVhZE5DR0lwc1lPaUxieW5sVkhCOEEteTZ5NVE?oc=5"
     },
     {
+      "id": "d880c46d85a6d6ef1341",
+      "title": "\"Grid-to-Chip: How Eaton Controls the Physical Bottlenecks of AI Data Centers\" - Simply Wall St",
+      "title_zh": "\"Grid-to-Chip: How Eaton Controls the Physical Bottlenecks of AI Data Centers\" - Simply Wall St",
+      "summary_zh": "\"Grid-to-Chip: How Eaton Controls the Physical Bottlenecks of AI Data Centers\" Simply Wall St",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-03",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQY2dYLWJqbE1QVDI2NVpiU3dKWVlnNlppcG9UbkJDS2h2YzBTTm9oM2ZzZm9wSEJYS3RsVzVYcGdTbjVEOUNyYklhYXR2R3pyaUJxYjJwc3BnOXpVbHV2TzVWdUIzMzkxd29Ba3RqN29kMEV5RWg2WVVZMXJRR3VuLWVRQ2wwN0FkeGNkZlZILXZ5MVo1cUNtOXp2Y1ZYdUlvRElDNF82WC1xaEJLMmJya3Y4bDhBbjBXSXRjel9lcHpwdjlsdEM2T2NQTjVXS3V6LV9qMTRUWnQ5RHhMMC1reVZydFNEX1NnZ1ZBNGRkMG0?oc=5"
+    },
+    {
       "id": "3b3baaeedfab9493a423",
       "title": "Why Is the Data Center Battery Energy Storage Market Becoming - openPR.com",
       "title_zh": "Why Is the Data Center Battery Energy Storage Market Becoming - openPR.com",
@@ -504,6 +564,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYUxDcUdIVllCWGtLRnRKOVlmLXRSaDRYMEhhTk9tU0ZwbTRFaWc1RlZ3Z2tUM0V4a1hMVmwwVElXVWtIeElSZjFleWFvMTBVdHJVeDlOaGVoRWpYNVFYRVVxTGdRdTJhUXA0Yl9EZGNsSU5FUW1sQVgwSXZOVWhnX2hpM1M0UVppNGFiWDhjRGVFSU1JSWtDYVZibzljYnJ1U19TLWlFTXk2SG85TkE?oc=5"
+    },
+    {
+      "id": "f6e6305177c511ad1581",
+      "title": "Vertiv Holdings Co (NYSE:VRT) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "title_zh": "Vertiv Holdings Co (NYSE:VRT) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary_zh": "Vertiv Holdings Co (NYSE:VRT) Stock Forecast & Analyst Predictions Simply Wall St",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-02",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPck5OTWlkMFEyWVZUcDVSOXBBU19BUW9rcEQzYS1XVXZWQ2dxYjVGQmtzdm1tU1hxTy1aODFHalVLazItRmFQbkg3WTV4bHVMc2U0OE5jdVBVMFhheGc5VWlNMGdMaXJoT21aUlB4bmFkcjhiLXhDZ3FlSlJuRHBTR0NfbW9TVWM?oc=5"
     },
     {
       "id": "726a68eeae57f7fff014",
