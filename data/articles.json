@@ -1,6 +1,138 @@
 {
-  "updated_at": "2026-12-08 07:07 UTC",
+  "updated_at": "2026-12-09 07:37 UTC",
   "articles": [
+    {
+      "id": "5a7d9b8ed492745915bd",
+      "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "title_zh": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "summary_zh": "Acquired from aluminum rolling and recycling company Speira",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/"
+    },
+    {
+      "id": "3983c9d93eb18a2f2037",
+      "title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+      "title_zh": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+      "summary_zh": "Will be Cerebras' first deployment in the country",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/"
+    },
+    {
+      "id": "30fd93bee7a781497eca",
+      "title": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
+      "title_zh": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
+      "summary_zh": "Most enterprise operators don't ask about CDU backup power until it's too late. Discover why enterprise data centers need dedicated UPS protection for liquid cooling CDUs",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/"
+    },
+    {
+      "id": "a867c052928261aba211",
+      "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+      "title_zh": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+      "summary_zh": "Second manufacturing facility in the UAE",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/"
+    },
+    {
+      "id": "6c5bceb9b9e6b125789a",
+      "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+      "title_zh": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+      "summary_zh": "Could feature 3.3GW generation plant",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/"
+    },
+    {
+      "id": "255c7d9161e9fd6d3a89",
+      "title": "DayOne plans €5bn data center near former coal power station in Portugal",
+      "title_zh": "DayOne plans €5bn data center near former coal power station in Portugal",
+      "summary_zh": "Construction could start next year",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/"
+    },
+    {
+      "id": "fb59cf9f0529e3037017",
+      "title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+      "title_zh": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+      "summary_zh": "So far, only six have volunteered to do so",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/"
+    },
+    {
+      "id": "64143524f9d3f113aea5",
+      "title": "Sponsored: Can AI make data center cooling autonomous – without compromising reliability?",
+      "title_zh": "Sponsored: Can AI make data center cooling autonomous – without compromising reliability?",
+      "summary_zh": "AI’s growing compute demands triggered a fundamental rethink of infrastructure optimization. Now, machine learning, digital twins, and control safeguards are helping operators move from reaction to anticipation",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-08",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability/"
+    },
+    {
+      "id": "0c158107b1e21037f436",
+      "title": "GPU Power Infrastructure Market Forecast to Grow from $12.94 Billion (2025) to $37.92 Billion by 2031, Profiling NVIDIA, Vertiv, Schneider Electric, Dell Technologies & 14 Other Key Players - Yahoo Finance UK",
+      "title_zh": "GPU Power Infrastructure Market Forecast to Grow from $12.94 Billion (2025) to $37.92 Billion by 2031, Profiling NVIDIA, Vertiv, Schneider Electric, Dell Technologies & 14 Other Key Players - Yahoo Finance UK",
+      "summary_zh": "GPU Power Infrastructure Market Forecast to Grow from $12.94 Billion (2025) to $37.92 Billion by 2031, Profiling NVIDIA, Vertiv, Schneider Electric, Dell Technologies & 14 Other Key Players Yahoo Finance UK",
+      "source": "Google News - UPS power",
+      "published": "2026-12-08",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFBkSC01VW1rQlJYWHJrV1RNLWxFd2VWT2xDTWs3VlhjaVdRTnR2bzdvcVl4TktfTzREZlQ2UmJSc1cxdFg0X0ZrSzVlZ2txRGt0YTJRYUU5MmhEaGQ4c3MxLW5MNFh0VUZEMGFLVjlkUndaVVpqbEVodjhWUXJ5UmZnU3NZMkNlODVJalh1ZVhuVUU?oc=5"
+    },
+    {
+      "id": "17e906689ecaff96aef8",
+      "title": "Rack Power Distribution Panels Market To 2035: Data Center Demand Supports Expansion - News and Statistics - IndexBox",
+      "title_zh": "Rack Power Distribution Panels Market To 2035: Data Center Demand Supports Expansion - News and Statistics - IndexBox",
+      "summary_zh": "Rack Power Distribution Panels Market To 2035: Data Center Demand Supports Expansion - News and Statistics IndexBox",
+      "source": "Google News - UPS power",
+      "published": "2026-12-08",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1VHVjJlYklHMk1NTHBWbkFrakhZNkJfaW10Q2xSSHBxdlFCdzV1SFFkZnpic3VLbkRYeUlhTV9sRkh3UF9hYmlLZC1wNVdNQ19FLVdRXzhOYmR0RE1CLUQxTzByekJYSkdCLTBoMkZ0NXhndkk5NHF1cGpiTVV4dHg1ekMwNDJ3Zmd6ZVRWNmZxVy1zdjJUaVd3SW9HTm1JblYzd09TcW5Pdm15MEF1cUJTM3ZtOXQwTFMyNXg4REdOLUVPRTVOQkNn?oc=5"
+    },
+    {
+      "id": "a98b4aa7c349321d249a",
+      "title": "The 5 MW Rack Is Approaching: Setting Up Power Architecture for Future AI Developments - IT Voice Media",
+      "title_zh": "The 5 MW Rack Is Approaching: Setting Up Power Architecture for Future AI Developments - IT Voice Media",
+      "summary_zh": "The 5 MW Rack Is Approaching: Setting Up Power Architecture for Future AI Developments IT Voice Media",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-08",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXF4Y1QzUmpwcnBScHlEVlI5bHdlOHk3b0Vyam9KSEN0VDdvWXVodWJQQ3diYVdZM0lzZVhKRHJsbzZvVE5VdnQyMzJTcUVUX1hpazc5MHFvQ0w1NGFpeGs2NzRYNFdVdkl4NFZLcXdiVUNncWk3MkFmSXdQS091WEJYX2JNbDFzS1p4RXFGNnpRWTZ1dXVQbjE3T05uV21BMWlqaG1WYVlPSE84?oc=5"
+    },
     {
       "id": "97b46ed1c392a559a4fc",
       "title": "Bus-Bar Power Systems Market To 2035: Battery Storage and Renewable Integration Drive Growth - News and Statistics - IndexBox",
@@ -192,6 +324,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVpSVlZ2Ul84cjlNMWhuOHJERTVfLS0tT3JWZEUwaEdiMW1JMTk0S0JELU5ZWWhHNTRPZ09lbGtPaXhBV0lYNjVKX0pqZUpoWnZEOEpmbWJ0S24taW14dGtLR1djeTd3dW0yUEsxbTNHVWg3T21CbXltYXZBWEMyZWNvV0RHWlplZHlzOXFMQkpOSkRSNXJBazlMQ2hTb0RpVUd1azdFc2NCOTNyV3pjQmptSXlrQXYxU3c?oc=5"
+    },
+    {
+      "id": "6754045adb0f2b5a3894",
+      "title": "U.S. Data Center Power Market to Reach US$7.25 Billion by 2035 as - openPR.com",
+      "title_zh": "U.S. Data Center Power Market to Reach US$7.25 Billion by 2035 as - openPR.com",
+      "summary_zh": "U.S. Data Center Power Market to Reach US$7.25 Billion by 2035 as openPR.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-07",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVkc1NEpBSTFxczd2NVBGY0ljZFFrbUdaX1FWYjJ2SVFqYWljTkJwbVBZck1IWXYzVGhFd2lhSEFoVVhOQ1VGaExySi1vaE5KSVM2d1Y2VzFvZGJpN2Yxalg0S3JJLTFDQ1hhUEUtM1JFZXpwc3JGdFA5NzB6bVY3YVRLVXlkMjBqSE05MUJlblpGeE56Nkp4UGxHVnBKUkFZTnc?oc=5"
     },
     {
       "id": "4f6cfdb14b8e77a42bb4",
