@@ -1,6 +1,138 @@
 {
-  "updated_at": "2026-12-11 07:37 UTC",
+  "updated_at": "2026-12-12 07:20 UTC",
   "articles": [
+    {
+      "id": "1843c4903c23e2f31617",
+      "title": "Sea gets approval for 40MW data center in Singapore",
+      "title_zh": "Sea gets approval for 40MW data center in Singapore",
+      "summary_zh": "Will be located in Jurong Island Data Center Park",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/"
+    },
+    {
+      "id": "33589c0c4fdb5f9e9b96",
+      "title": "Data center project in Reșița, Romania, canceled",
+      "title_zh": "Data center project in Reșița, Romania, canceled",
+      "summary_zh": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/"
+    },
+    {
+      "id": "349f59a9bd3f71d430a9",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "title_zh": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "summary_zh": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/"
+    },
+    {
+      "id": "441ea294f0ca62b6b587",
+      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "title_zh": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "summary_zh": "Disqualifies 18 proposed projects as part of data center audit",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/"
+    },
+    {
+      "id": "c3f322c6dd4646284ede",
+      "title": "Samsung powers Verizon toward 6G with vRAN deployment",
+      "title_zh": "Samsung powers Verizon toward 6G with vRAN deployment",
+      "summary_zh": "AI-RAN efforts powered by Granite Rapids",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/"
+    },
+    {
+      "id": "a15f4a2344b75d7e5c42",
+      "title": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations",
+      "title_zh": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations",
+      "summary_zh": "RDHx solutions offer a flexible, scalable cooling approach for high-performance computing (HPC) and AI workloads in both existing and new data centers",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/"
+    },
+    {
+      "id": "f04b28719efca40f721d",
+      "title": "Digital Realty breaks ground on Cyberjaya data center",
+      "title_zh": "Digital Realty breaks ground on Cyberjaya data center",
+      "summary_zh": "KUL12 to add 14MW of capacity",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/"
+    },
+    {
+      "id": "1d2c74aea997608d7097",
+      "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+      "title_zh": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+      "summary_zh": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/"
+    },
+    {
+      "id": "ef296cd8dcd089b13956",
+      "title": "After the grid date, who reads the first fault?",
+      "title_zh": "After the grid date, who reads the first fault?",
+      "summary_zh": "And a look into how these faults can be managed",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/"
+    },
+    {
+      "id": "1cc802704f0b21d33abb",
+      "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "title_zh": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "summary_zh": "Will apply to facilities with a capacity of 15MW or more",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/"
+    },
+    {
+      "id": "6d8b31a3903e03275e03",
+      "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+      "title_zh": "AWS buys 150 acres for data center project in Aurora, Colorado",
+      "summary_zh": "Land was purchased for $78.65m",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/"
+    },
     {
       "id": "d30320e7f23600a9b931",
       "title": "AI Data Center Power Infrastructure Market Size to Reach USD - openPR.com",
@@ -168,6 +300,42 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZVVUSGNDWUhDTGtJU0RlaFY4bnE2eVJHSUVkZHZpb2FJN3FhbWFsMzg2UVlPTmNSMXc5M251dXcxUm1UOUZzbXRDZTRSOVo0cXl4MEZ0VVNYemlMeGZ3?oc=5"
+    },
+    {
+      "id": "f74c4b183c9e4f37ecbd",
+      "title": "Vertiv Holdings Co (VRT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "title_zh": "Vertiv Holdings Co (VRT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "summary_zh": "Vertiv Holdings Co (VRT) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "source": "Google News - UPS power",
+      "published": "2026-12-10",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LT1pWN19FaU1Ec3psd2ZLLW5VTkpOQktrZWZ1ekt5Mzk3aFRuQ2stUE00LXlyRlNvZnFXdXlxVU1DQ0lrX1Y2NENMUVRQamVE?oc=5"
+    },
+    {
+      "id": "68955b6c5a917022ae5a",
+      "title": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance Australia",
+      "title_zh": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance Australia",
+      "summary_zh": "Vertiv Holdings Co (VRT) stock price, news, quote and history Yahoo Finance Australia",
+      "source": "Google News - UPS power",
+      "published": "2026-12-10",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQcXdFSmhEN1hFSUtDZ0hkSUVXc0llSVFMOEJEajc0aDl2UWM5bDlUNXpUS1VBZmVOUDZMa1MwZjJndlhXcmpuQmx0TkNzMmkz?oc=5"
+    },
+    {
+      "id": "004da5b8dd72f4d8d2bd",
+      "title": "Transformerless UPS Market Size, Share & Trends, 2027-2036 - SNS Insider",
+      "title_zh": "Transformerless UPS Market Size, Share & Trends, 2027-2036 - SNS Insider",
+      "summary_zh": "Transformerless UPS Market Size, Share & Trends, 2027-2036 SNS Insider",
+      "source": "Google News - UPS power",
+      "published": "2026-12-10",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGbkhLaTRnNzdlWVdkTHAwYkVNVk53YnNBLVN0ZFhNVUg4TEpoa3VMSVA1WlVXak10WW9ZTDBCQzhja1VuTEQ0SnllWUtYTHAySnZkUzlnU0lrOUJxQ2ktSjh0cTRsVWFpbXlncGRuRklvVEZyQnc?oc=5"
     },
     {
       "id": "38f0a8c5a0ed81daa139",
@@ -372,6 +540,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS05EZ2V6VW1SbGM0cXBBbm1YZmxZNHc1Z2czbHFlMHR6ZDYwT01VeTFTTEE2MkNWcWhOOS1tMVh2d1BYUnZCN3RtZVVJV25ZTUl6WnNYNDNiWkRnaHVNN3BjZjJlSEUxajgzOWJzcmJ2SE5FTFIxUm5zLWZkaVF4RGhYMVVrMDk3dlE5QVR4SQ?oc=5"
+    },
+    {
+      "id": "3fb974d8949aeb2dbe3f",
+      "title": "Malaysia to reject new data center applications over water constraints - ET Datacenters",
+      "title_zh": "Malaysia to reject new data center applications over water constraints - ET Datacenters",
+      "summary_zh": "Malaysia to reject new data center applications over water constraints ET Datacenters",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-09",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQRjZKZjJLQkxSYjh6Z3JCa25FTlNFLTlwTS1NLUh1bDNIYTBhU0dIZ3lCYWRaRFl4V25ldDNwMU1taUhwSjBRWWdTS3RSaDBQRkxXLWpIV0kyX0xvREJnUWFZTnB2SGVUMnVqeUNkelJxN2VOMUxDOHAtVUVEZUpjLVFHZEhZdTZSVWRQeTIzX0k1X1lGN2g3RTRDM1hIb3F4bDhKY0x3ZGRJZGJuN0hfak9ocm5RbFdUZF9CQXlPb1lJNE5QTDlVbDNCNG50UFE3blUtd2hZdTBFNEZFSHJzcGpfYzFZeGdxN0gtQ3BwX2d0SWlFOG9hSkpKcm1SOWpOaksxN3VYS3NabGJiUTV4QVRoTW5zdmpTNUdXY3NIblZ2N3l3U2JKNXlHYm1Ja2d5X3hB0gH8AUFVX3lxTE9RcVRUZk83d1RvcU52TUFxeXR2dzAtQWNPZ1ZmWS0xZkhHSEl3Vk9OeU5oeko2dndTMm12czRGRTZZWEE1bndyeXZlTEtFY0xCQ0c3elNfYml1cmVENUY2TlNrU3lrZHhQRWV2OC1SUHZOYnRDYTBzV3pfQktNUVRQM0gwckhaekF3LUJ6VVNtZGVTbzN0YkpfdkdlWmNVcDdjZnZrRXl1ZklaR3B4cEdocnU3LTZPU1dicThSeFdnY2xTQ2pBV3NtcTJZUU9nWGNsdlNOa28wTTlHcENVTUJQeFIybWwwcGNEVWp4bEYxeVRFdWRoM1R1LVZRWQ?oc=5"
     },
     {
       "id": "5a7d9b8ed492745915bd",
