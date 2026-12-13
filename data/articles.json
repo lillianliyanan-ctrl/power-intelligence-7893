@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-12 07:20 UTC",
+  "updated_at": "2026-12-13 07:50 UTC",
   "articles": [
+    {
+      "id": "acbd5c36772d1bfa314d",
+      "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
+      "title_zh": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
+      "summary_zh": "Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-12",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/"
+    },
+    {
+      "id": "29bc25e7414afbdfd5d8",
+      "title": "Datacenter Grid Interface Equipment Market in Canada: Size, Trends and Forecast to 2035 - IndexBox",
+      "title_zh": "Datacenter Grid Interface Equipment Market in Canada: Size, Trends and Forecast to 2035 - IndexBox",
+      "summary_zh": "Datacenter Grid Interface Equipment Market in Canada: Size, Trends and Forecast to 2035 IndexBox",
+      "source": "Google News - UPS power",
+      "published": "2026-12-12",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzRfWEp6Nl9ud0Q1QnpZZXJTOTVsdTBXVWRyUmMxSkk0OGp4aHFjT0xKREhDZzEwZm9fZEFIdHQ5MVNpUVN1MmlIS1ZXRDAyMXpfRWluajZCMnRGTVpTZzBjMVAtcmFoVnJFZXhINlZWdWJRU0Vham9uYlJBa1dPM0lkU2tnTllRNmo3Sk83NzRCVDhOV1BONzI4NTFWWnNPbEc0cVdPLVN1clZONloxQ3g1cVhjRDVYeldNbTV5eFc?oc=5"
+    },
+    {
+      "id": "ba4f81bf8b094ff04f9b",
+      "title": "Data Center Cooling Is Now AI’s Biggest Bottleneck | David Tearse｜MTS - finance.biggo.com",
+      "title_zh": "Data Center Cooling Is Now AI’s Biggest Bottleneck | David Tearse｜MTS - finance.biggo.com",
+      "summary_zh": "Data Center Cooling Is Now AI’s Biggest Bottleneck | David Tearse｜MTS finance.biggo.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-12",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zNkhQMTMwLVFNVmF2dFFTWFRrM3E2TjRGWk5aNmoyVEVHVFUzc0I2dko3Y3pqYVZBODRnRjFxUzBuUU9MZE5jU21XMHVhODZlNFVhdUJXdjNxdzQ5Q0Nj?oc=5"
+    },
     {
       "id": "1843c4903c23e2f31617",
       "title": "Sea gets approval for 40MW data center in Singapore",
@@ -336,6 +372,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGbkhLaTRnNzdlWVdkTHAwYkVNVk53YnNBLVN0ZFhNVUg4TEpoa3VMSVA1WlVXak10WW9ZTDBCQzhja1VuTEQ0SnllWUtYTHAySnZkUzlnU0lrOUJxQ2ktSjh0cTRsVWFpbXlncGRuRklvVEZyQnc?oc=5"
+    },
+    {
+      "id": "7dc518f34de619830969",
+      "title": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance Singapore",
+      "title_zh": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance Singapore",
+      "summary_zh": "Vertiv Holdings Co (VRT) stock price, news, quote and history Yahoo Finance Singapore",
+      "source": "Google News - UPS power",
+      "published": "2026-12-10",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aWVUyb2FOTEZ1NkxQczdPY01XblR5TmlwOTdURm0tY2NLT2hJRmQxVGNSZmRqMHZIU0ZRYWVvRU5LSWpkZ3YtcTg0SUhSeGJR?oc=5"
     },
     {
       "id": "38f0a8c5a0ed81daa139",
