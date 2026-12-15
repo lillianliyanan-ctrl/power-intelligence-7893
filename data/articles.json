@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-14 08:06 UTC",
+  "updated_at": "2026-12-15 07:43 UTC",
   "articles": [
+    {
+      "id": "70698dca20de4223a56e",
+      "title": "AI Data Center Power Infrastructure Market to Reach USD 239.26 - openPR.com",
+      "title_zh": "AI Data Center Power Infrastructure Market to Reach USD 239.26 - openPR.com",
+      "summary_zh": "AI Data Center Power Infrastructure Market to Reach USD 239.26 openPR.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-15",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSE1rdTZkd2o1c0ZDRWRseld3LWx0WEZWM1BqNmZleUhIVW5BRTVyX0xublliV3llMFRJWkVkdzU2T3BjMndvTVZIeGsyaGl6WDRtUmtmcVRhOUkwOF9RVjVVd1NvbjJybnR2RHE5QjdpWmtkbGhidmVzZnpLb2ZKM0czemJac1EtVkhtS3RFRXFBUGtVY2tkMk9Gd1ExNDg?oc=5"
+    },
     {
       "id": "6d9fe60369f8555bd8c0",
       "title": "Shanghai Electric Advances Power Solutions for AI Data Centers and Overseas Grid Upgrades - Yahoo Finance UK",
@@ -24,6 +36,162 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtckhuR21DVXJEVUNMLWRXOHpXb2FIWGdTNW1BSXVBcF94ZEdyTE5zVkdvd2lKend2U3pac3F1WGxYMmp6RnY2REM4VHMtNjJHWnVVMGRpVHUyWnc2RDk4ZHJZenhjZGRTVTY3X1NMTjNJUmdwR1E?oc=5"
+    },
+    {
+      "id": "5715a5a05fcfa9ca73e4",
+      "title": "Space compute for who?",
+      "title_zh": "Space compute for who?",
+      "summary_zh": "Unpacking demand for the orbital data center revolution",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/"
+    },
+    {
+      "id": "2859d698a1fc16c08f83",
+      "title": "The AI memory shortage is also an architecture problem",
+      "title_zh": "The AI memory shortage is also an architecture problem",
+      "summary_zh": "How much useful work can each terabyte deliver—and how much power, bandwidth, and rack space does it take to deliver it?",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-memory-shortage-is-also-an-architecture-problem/"
+    },
+    {
+      "id": "9a4a00ebfd5e60630afc",
+      "title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+      "title_zh": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+      "summary_zh": "ChronoScale signs a ten-year lease for capacity",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/"
+    },
+    {
+      "id": "fab76d1ed313b49fc4c0",
+      "title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+      "title_zh": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+      "summary_zh": "Stack lining up \"several billions\" in investment for project",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/"
+    },
+    {
+      "id": "55d9cc949f5e5f8ad8f3",
+      "title": "Republican senator proposes one-year moratorium on AI data centers",
+      "title_zh": "Republican senator proposes one-year moratorium on AI data centers",
+      "summary_zh": "Unless they meet five stringent criteria",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/"
+    },
+    {
+      "id": "418e0591e393cd5524f1",
+      "title": "Sponsored: Thermal boundaries in AI infrastructure",
+      "title_zh": "Sponsored: Thermal boundaries in AI infrastructure",
+      "summary_zh": "Why the future belongs to a cooling toolbox",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/thermal-boundaries-in-ai-infrastructure/"
+    },
+    {
+      "id": "f0049f3db9caebfd9017",
+      "title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "title_zh": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "summary_zh": "Set to power a planned AWS data center behind the meter",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/"
+    },
+    {
+      "id": "22164690e9149f100021",
+      "title": "GreenOak acquires Goldacre's data center development site in London - report",
+      "title_zh": "GreenOak acquires Goldacre's data center development site in London - report",
+      "summary_zh": "Sunlife-owned investor moves into London's data center market",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/greenoak-acquires-goldacres-data-center-development-site-in-london-report/"
+    },
+    {
+      "id": "9c4581db935b9ee08c85",
+      "title": "Malaysia introduces new data center regulations including higher grid connection charges",
+      "title_zh": "Malaysia introduces new data center regulations including higher grid connection charges",
+      "summary_zh": "Regulations also seek to prevent speculative projects from reserving data center capacity",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/"
+    },
+    {
+      "id": "130d774829eb07a4a207",
+      "title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+      "title_zh": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+      "summary_zh": "Works soon to commence",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-14",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/"
+    },
+    {
+      "id": "04c9e571dd5f22c305b1",
+      "title": "Standby UPS Devices Market To 2035: Industrial Automation Demand Supports Expansion - News and Statistics - IndexBox",
+      "title_zh": "Standby UPS Devices Market To 2035: Industrial Automation Demand Supports Expansion - News and Statistics - IndexBox",
+      "summary_zh": "Standby UPS Devices Market To 2035: Industrial Automation Demand Supports Expansion - News and Statistics IndexBox",
+      "source": "Google News - UPS power",
+      "published": "2026-12-14",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV09aZ3R3Y21jMFNGNVRkR09EWUFpSWdiQ0dyZXdqc25VZWxKcVFkZUxpOVBJSzVGR2FNSWxkYWs4WGVjWnIwNWdjNkJLb2ZuNGhXX21EMXVHcFVJNXlPOW1RU0kzS3ZaakVHQ1VUNUV1elcwVUt5dXNXa1NuSEdfNWJlWWRrVFp1eU1hV3R4cC1FUjBMRkdad2I2VTJFR1ZFNEFjZjFVc0FrS25GWHJBQk1yLU5SVHdqYTY4SjBhR01rbDBScEhRMGFyNndlRnoydURlNEd3?oc=5"
+    },
+    {
+      "id": "f376b7f5fbf69c6e5fb9",
+      "title": "State of Charge Estimation Market Forecast to 2035: EV Demand and Grid Storage to Drive Growth - IndexBox",
+      "title_zh": "State of Charge Estimation Market Forecast to 2035: EV Demand and Grid Storage to Drive Growth - IndexBox",
+      "summary_zh": "State of Charge Estimation Market Forecast to 2035: EV Demand and Grid Storage to Drive Growth IndexBox",
+      "source": "Google News - UPS power",
+      "published": "2026-12-14",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXzBFWTFuSEs4d2xBU3g3d3FQRHB3YzhIeEc4QkxQX1ZlSTFMRkREM1pFVDEyZXc5M01MVDdPbXNaNlQ3cDdQNVQ4N2pnVjg1TndlR0RqVDlCSjlsa2FkcWk2Z0Q4SHlXVUFoUVZtRlktWjAzVmg0SUR2Ujh5ZExtWHBKRGlEWVh5QlFoSXZpa0xrZ3gxVDFwLVJJTHg0M0RxaVRfX2daVU9Jd3I2b0RTTlVwbWMtSE14Y0VnYTk1WkI?oc=5"
+    },
+    {
+      "id": "09329b7f94a6eb1ee945",
+      "title": "Malaysia scrutinizes data center power allocations amid phantom demand concerns - ET Datacenters",
+      "title_zh": "Malaysia scrutinizes data center power allocations amid phantom demand concerns - ET Datacenters",
+      "summary_zh": "Malaysia scrutinizes data center power allocations amid phantom demand concerns ET Datacenters",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-14",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd3RuMkpBUTFqb0ZwQjFXdlJmLUtJeEUwWW5FZW9oZnZnamtWNE1MOUdtTGVTLTFBeVNFYnRQLWpwTVhxdVR2a1YxU3RoWUNLdWdiVDFjTDF1a1lCQlp3REpmSWFRZkc1eVQyemZfekFqQzJab0xDenpldjdRVmNrc1YwT05Xdzg5Nl84WUw0M3ROYld4bjJxREVsRnhRQ2ozdXBTNFp4T0RoMWFldG50Q0dYM2d5SlN1MlVkamtxRE13TC1EaU5hd3BtTU5RclpqNzVWYWVWbDUxMnJsSFY2czF1QVlpYU1GNHVMUWkzVXFYRlBpY1l3QzhEYmh4cUZBY0lj0gGIAkFVX3lxTFBiYXVrZExxamplMk8yRVduQ1ZMSjlzaE92c3F6dF9KZHBMZE5IUTlaa1F1UURrOV9KZWU5TmVHbTkwWHdUQUZ3Tm5MRkhiR3MwWjY4eUM3SGZFRWticDdEV3lna0p0TGtEOWhVQzdTbkp3NzFOTk9TeEt1NTlPNEEtYWxfd3lKbHJ3MXV0V19XTzk4ZDhIWUpYUlZ0VE9NcTRNajMxZnFSWloycEpEb0YwNGo5Q01qVWpUNzI1MmU4c0tYUVdTZ21wdXo2QTVkcmxBcUtzNUNaUFIzMzhKTnpPbzFtenlNekU1SHFJOHN4Vk9GbHk0bzh1b2t3c1JQUkloZ3BzU2NqRg?oc=5"
     },
     {
       "id": "a65339f01f2cc94e0377",
@@ -420,6 +588,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aWVUyb2FOTEZ1NkxQczdPY01XblR5TmlwOTdURm0tY2NLT2hJRmQxVGNSZmRqMHZIU0ZRYWVvRU5LSWpkZ3YtcTg0SUhSeGJR?oc=5"
+    },
+    {
+      "id": "fc0bfa4887a240a3a49d",
+      "title": "Latin America’s Data Center Growth Hits Power Limits - Data Center Knowledge",
+      "title_zh": "Latin America’s Data Center Growth Hits Power Limits - Data Center Knowledge",
+      "summary_zh": "Latin America’s Data Center Growth Hits Power Limits Data Center Knowledge",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-10",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLThhczBHWGFpZWtINjM3LTBxQnAxdXM4Z0dFbkwwaUVfZndPRmdXMHlVWGFsS2M1V1ZZWEg1OVVZY2ItcVdWWUxITjMtU3RtbzA2eFllY1VpaTNqYVNGVV9TTzBkVV9DLTJ1ZDkwNERYcU5ZWW9xVzlvYUdFZEFqVnRmamtJR2YyNzk3Q1BVcEt5cWtBX05Nekt5c0pxeHByLXMzdWp4aFl4WmpoOURRX1NkS3RZZw?oc=5"
     },
     {
       "id": "38f0a8c5a0ed81daa139",
