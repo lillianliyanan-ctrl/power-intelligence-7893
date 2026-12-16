@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-15 07:43 UTC",
+  "updated_at": "2026-12-16 16:49 UTC",
   "articles": [
+    {
+      "id": "521d2246cf1483cf2a04",
+      "title": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
+      "title_zh": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
+      "summary_zh": "Norfolk and Norwich University Hospital NHS Foundation Trust wants to remain on-prem",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site/"
+    },
+    {
+      "id": "f20e2c47c5bb02380df9",
+      "title": "Sustainable procurement for resilient, low-carbon data centers",
+      "title_zh": "Sustainable procurement for resilient, low-carbon data centers",
+      "summary_zh": "How lifecycle-driven purchasing strengthens resilience, lowers emissions, and reduces total cost of ownership",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers/"
+    },
+    {
+      "id": "102a2aa2572e034e3a49",
+      "title": "Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion",
+      "title_zh": "Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion",
+      "summary_zh": "Will support Nebius' deployment at Vantage Data Centers’ Newport campus in South Wales",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion/"
+    },
+    {
+      "id": "9a2e7a5006026604b994",
+      "title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+      "title_zh": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+      "summary_zh": "Could offer an alternative on-site power option for data centers",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/"
+    },
+    {
+      "id": "49fd35663dd9a55c28dd",
+      "title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "title_zh": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "summary_zh": "Funding recipients include GridCARE and Google-backed Tapestry",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/"
+    },
+    {
+      "id": "60e8b34ec95a3f61624e",
+      "title": "GPU power management start-up Neuralwatt raises $7m in seed funding",
+      "title_zh": "GPU power management start-up Neuralwatt raises $7m in seed funding",
+      "summary_zh": "Funding will support company's transition from pilot to full-stage deployment",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/"
+    },
+    {
+      "id": "1c7942054a3590b554c7",
+      "title": "Microsoft recruiting for carbon-free energy director",
+      "title_zh": "Microsoft recruiting for carbon-free energy director",
+      "summary_zh": "Will sit within the hyperscalers' cloud operations & innovation team",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-recruiting-for-carbon-free-energy-director/"
+    },
+    {
+      "id": "e98a14fe2331aea0252a",
+      "title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "title_zh": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "summary_zh": "Agreement signed with Singapore Economic Development Board",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/"
+    },
+    {
+      "id": "ac57a4e643b0e8133365",
+      "title": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power - Data Center Knowledge",
+      "title_zh": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power - Data Center Knowledge",
+      "summary_zh": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power Data Center Knowledge",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-16",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUszS2RubngtODVva1Rnby1vcWJHalVObUpwXzZjbTlQVjdZQXE3Wml2d3V6b3NEOUt0d0NkcDh1bVdzTlJhVWh1QUl4VHVYcVEzZFFsUmc5MmRpNWN1TnNjMlJHc1VrN1ZxWFBzYUtNN3dHWHZ0SGFGMlNGQW1IUnYwRHpRQTFqcXRUMzdINDA1MVZqLUY4ZUw5N05aUmFIWU9Ea3dOclplSXRtUFNpRW85WURnZjRmMVYtQjZIS1RJdw?oc=5"
+    },
+    {
+      "id": "2797ea0d9756723743d8",
+      "title": "UL Solutions Certifies First Medium-Voltage Solid-State Transformer Under AI Data Center Power Program - 01net",
+      "title_zh": "UL Solutions Certifies First Medium-Voltage Solid-State Transformer Under AI Data Center Power Program - 01net",
+      "summary_zh": "UL Solutions Certifies First Medium-Voltage Solid-State Transformer Under AI Data Center Power Program 01net",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-16",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXhwTkdXTXg4UkpIeVJVeF9HNTdPaHhrQ0JkbENENkhjazlYME5CQllMaUdENm1wZlV1WWNQR0hiZWNFVjM3V0g4SWtGNzNJRWRlNjZsYVpPLXBNRXBwRlpKRG1lMS1oZ0JNQUd4MlFEdG5wY3FaYXZSQ01lRnFrMHdKTWxxUFl3V2R4N0FTSlVmTjR1NGhKUEJNVkVuRkFhRU1QUDIyeVZlb0Y4aXVRbmYyeExFQVJSMlR5N3l3VDYyUQ?oc=5"
+    },
     {
       "id": "70698dca20de4223a56e",
       "title": "AI Data Center Power Infrastructure Market to Reach USD 239.26 - openPR.com",
@@ -12,6 +132,30 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSE1rdTZkd2o1c0ZDRWRseld3LWx0WEZWM1BqNmZleUhIVW5BRTVyX0xublliV3llMFRJWkVkdzU2T3BjMndvTVZIeGsyaGl6WDRtUmtmcVRhOUkwOF9RVjVVd1NvbjJybnR2RHE5QjdpWmtkbGhidmVzZnpLb2ZKM0czemJac1EtVkhtS3RFRXFBUGtVY2tkMk9Gd1ExNDg?oc=5"
+    },
+    {
+      "id": "0661d5248f7e88eb192d",
+      "title": "ABB invests $200 million in European production to support data centers and industrial electrification - Yahoo Finance UK",
+      "title_zh": "ABB invests $200 million in European production to support data centers and industrial electrification - Yahoo Finance UK",
+      "summary_zh": "ABB invests $200 million in European production to support data centers and industrial electrification Yahoo Finance UK",
+      "source": "Google News - UPS power",
+      "published": "2026-12-15",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckpyN0Mxc2FTaC0tYk9reXZCT19GOVhTMjB6akpSYUluMFIxVWJaeHZOSXVDc2tWSHM4UEM3OUYwdXFpWGszWWt3VXluS01YSGppTDllSncyWXEyVVlqUDZSeDBDckFqQ2pQNi1CWTV0WWwyUHB0dk1kWklKQlJZR05UaVNYNGE5?oc=5"
+    },
+    {
+      "id": "16046d706d34e8c36f43",
+      "title": "Enphase’s transformer frees more energy for AI data centers - Electronics360",
+      "title_zh": "Enphase’s transformer frees more energy for AI data centers - Electronics360",
+      "summary_zh": "Enphase’s transformer frees more energy for AI data centers Electronics360",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-15",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEdEbGY4REs1WkNIenVKVmk2bXZjTE5SVXZlbm1hYmdNNFk5UTJrbnpDY1lOUVl2c0xBN3dNeExLbWtfdEEtVW5LR3lhSVN5WUdhdzZlSFZuV1F1dG1SU2c2ZnFxRGJqZEp1dmUxamp1cUVqV3JWOHI2RUlTaHUyUGJpYjg4VVhkUElBR0duYmEzVXN3U1IyOXV2Q3VCa1M2dFJLTUNKY3IyWkdhbVN0eQ?oc=5"
     },
     {
       "id": "6d9fe60369f8555bd8c0",
@@ -204,6 +348,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR09udFJNUkkzWHcyTjhxS2hHQm1FS04zQWFweWpTaUZkT0xtU182cDlVek9OaWhoYWtpSmlBakR5SklBRy0wNGVjTEgwSE5ld3lneGJpUzV5NW1zTnNFcmdzQ19qeWJLSnc5cHp2ZHhNc1VGYmE5T25yZm1lT1RaeFpiRDloNUx1R0NoUUk4amxicG5EekkwUVZRbk02eHYtV1RJdzhybVFuRE5mY3E5T0E3Nlo3Z0Z2WnljTWZRSHlNNGpuTnRHQnFYZ0l6dw?oc=5"
+    },
+    {
+      "id": "a2fe8bc95c145bb26da2",
+      "title": "Vertiv Holdings Co (49V.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "title_zh": "Vertiv Holdings Co (49V.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "summary_zh": "Vertiv Holdings Co (49V.F) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "source": "Google News - UPS power",
+      "published": "2026-12-13",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zaVBsWlpMX29XMy1Xdkw0RDE4RUVqX1VBSF9NeWVrQ3ZNRmZtemViMGVPb1N3Q1lOOVFyeWdkemZNNlo2dW5xdWI2UmJmc1hHV3gw?oc=5"
     },
     {
       "id": "acbd5c36772d1bfa314d",
