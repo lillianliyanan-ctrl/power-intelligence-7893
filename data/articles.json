@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-16 16:49 UTC",
+  "updated_at": "2026-12-17 12:34 UTC",
   "articles": [
+    {
+      "id": "4673da4e95b5d6ad8494",
+      "title": "Plans filed for 45MW data center in Chicago, Illinois",
+      "title_zh": "Plans filed for 45MW data center in Chicago, Illinois",
+      "summary_zh": "Site once earmarked for development by Equinix",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/"
+    },
+    {
+      "id": "17d5e9e2f8ba06dc9c12",
+      "title": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
+      "title_zh": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
+      "summary_zh": "Will see the company deploy its FlexConnect technology across the utility’s footprint",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/"
+    },
+    {
+      "id": "d1eae2722d85777bae30",
+      "title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+      "title_zh": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+      "summary_zh": "Bridge targeting “several hundred megawatts” of capacity in the country",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/"
+    },
+    {
+      "id": "24fd8c55cdd902f16aeb",
+      "title": "Colt DCS data center in London reaches ready for service",
+      "title_zh": "Colt DCS data center in London reaches ready for service",
+      "summary_zh": "31MW London 4 launches a year later than planned",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/colt-dcs-data-center-in-london-reaches-ready-for-service/"
+    },
+    {
+      "id": "b5785fb543e8e352d3ee",
+      "title": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma",
+      "title_zh": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma",
+      "summary_zh": "Google set to lease campus",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/beale-infrastructure-tops-out-data-center-outside-tulsa-oklahoma/"
+    },
+    {
+      "id": "50c2291c133763d9f593",
+      "title": "European data center startup Calcore secures €31m in pre-seed funding",
+      "title_zh": "European data center startup Calcore secures €31m in pre-seed funding",
+      "summary_zh": "Company targeting modular builds at energy-rich sites",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/"
+    },
+    {
+      "id": "8368608ad607deb782bb",
+      "title": "UPS behavior under grid disturbances",
+      "title_zh": "UPS behavior under grid disturbances",
+      "summary_zh": "Fault ride through features in Vertiv™ large power UPS",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/ups-behavior-under-grid-disturbances/"
+    },
+    {
+      "id": "c5cfcfbd984d5dfef776",
+      "title": "Sponsored: Powering Jordan’s digital future: Three decades of expertise in critical power solutions",
+      "title_zh": "Sponsored: Powering Jordan’s digital future: Three decades of expertise in critical power solutions",
+      "summary_zh": "Alghanem and Rehlko celebrate three decades of partnership, bringing global power expertise and local engineering capabilities together to support an increasingly connected world",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/product-news/powering-jordans-digital-future-three-decades-of-expertise-in-critical-power-solutions/"
+    },
+    {
+      "id": "9ab18cbc3871968a71bf",
+      "title": "Sponsored: Why modern DCIM is the foundation for AI-ready data centers",
+      "title_zh": "Sponsored: Why modern DCIM is the foundation for AI-ready data centers",
+      "summary_zh": "As AI workloads increase power and cooling demands, data center operators need a trusted operational data foundation to unlock stranded capacity, improve efficiency, and enable intelligent automation",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-17",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/why-modern-dcim-is-the-foundation-for-ai-ready-data-centers/"
+    },
     {
       "id": "521d2246cf1483cf2a04",
       "title": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
@@ -120,6 +228,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXhwTkdXTXg4UkpIeVJVeF9HNTdPaHhrQ0JkbENENkhjazlYME5CQllMaUdENm1wZlV1WWNQR0hiZWNFVjM3V0g4SWtGNzNJRWRlNjZsYVpPLXBNRXBwRlpKRG1lMS1oZ0JNQUd4MlFEdG5wY3FaYXZSQ01lRnFrMHdKTWxxUFl3V2R4N0FTSlVmTjR1NGhKUEJNVkVuRkFhRU1QUDIyeVZlb0Y4aXVRbmYyeExFQVJSMlR5N3l3VDYyUQ?oc=5"
+    },
+    {
+      "id": "ac0987f7cabe545896c7",
+      "title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+      "title_zh": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+      "summary_zh": "Will be the sole tenant of IC3 SuperWest",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-16",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/"
     },
     {
       "id": "70698dca20de4223a56e",
