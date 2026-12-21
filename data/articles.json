@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-20 11:45 UTC",
+  "updated_at": "2026-12-21 14:31 UTC",
   "articles": [
+    {
+      "id": "ea3ebc119775a6c9cd09",
+      "title": "DCD Magazine #63 - The Virginia demand dilemma",
+      "title_zh": "DCD Magazine #63 - The Virginia demand dilemma",
+      "summary_zh": "The biggest data center stories",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-21",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/"
+    },
+    {
+      "id": "b8a1533d565218d52b1b",
+      "title": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+      "title_zh": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+      "summary_zh": "TIM will use the financing to reach its 95 percent 5G population coverage target",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-21",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/"
+    },
+    {
+      "id": "f15e50a4980883fe5c8d",
+      "title": "Aggreko launches UPS rental fleet for North American data center customers",
+      "title_zh": "Aggreko launches UPS rental fleet for North American data center customers",
+      "summary_zh": "Offering units in six different capacities",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-21",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers/"
+    },
+    {
+      "id": "23eaa90e8bb760ffd177",
+      "title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "title_zh": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "summary_zh": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-21",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/"
+    },
+    {
+      "id": "ada090178fc6247a6f55",
+      "title": "Granite deploys containerized data center in Copenhagen, Denmark",
+      "title_zh": "Granite deploys containerized data center in Copenhagen, Denmark",
+      "summary_zh": "Company's first container deployment",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-21",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/"
+    },
+    {
+      "id": "328c260e5814d889b053",
+      "title": "Sponsored: Operational excellence starts with the right people",
+      "title_zh": "Sponsored: Operational excellence starts with the right people",
+      "summary_zh": "Change starts at home: Why developing the data center workforce is critical to delivering innovation",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-21",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/operational-excellence-starts-with-the-right-people/"
+    },
+    {
+      "id": "bf4b11b7b20edb493885",
+      "title": "Delta launches 3MW liquid cooling CDU and Modulon UPS system in Mumbai - ET Datacenters",
+      "title_zh": "Delta launches 3MW liquid cooling CDU and Modulon UPS system in Mumbai - ET Datacenters",
+      "summary_zh": "Delta launches 3MW liquid cooling CDU and Modulon UPS system in Mumbai ET Datacenters",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-21",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRERVbXBiMTgzQ2NmYlAwcy1Ya2dKWGQ5TXZTc0VGX0FqZWNkUWZsaHpPdWU4TVl3R1p3YllZVUFabFFMNUFzX1B5MXF2amN2WGFfUm9ad3FyQkQwbEU0c2RhX2JLTXR1NHd4cmpQVTFYY2txV3dHWFdialJzeEhUbUlvLURBdy1PVXVkSXZxYmdweE4wbWtrNzZ2OWN4WkhhNG9rWkx5Q0dyOU9EM3ZFN19nbHMzd21jSGF6RWpTZGRfQnRIYjlyeDhnU2lXOHJxVmNoUHRHQzd1bm1sSTBWeV9FeGh0aEdBQzU4UGtHQlFFRlhibHRF0gH8AUFVX3lxTFBBRXpIeEtNWUlOTEVVRTVrOHdqTGlfQ1hQRGpvWjNzU2s5OWhMQ0xvNUZwN3YzZDFkMGtNZ1ZSYm84M3NFZnl6cXBUWVVhNXFtcHZQOFU3OTJGUjBfbkRYZFNfSHBXRWcwTFQ5R0R0ckljN1FkMlNpQlllcWFPU3J1UzFwN09IVE1CbThleFBmT3dnS1UtOFJXTGJ6T1J6X1N2eWtmZlZWYXBqcm9NSnE0WnF5OXRPZDFjdnVvY3hzZUZOVW9sVTI1SF92QnpTN1k4Z3g1azY2QldHTU5ZbU9peTMwbFE0OGF0dUhQbDhJN19ILTg0QVNoVmRwOA?oc=5"
+    },
+    {
+      "id": "67a8928417fee0ba34b5",
+      "title": "Delta DC SPACE 2026 Mumbai: Grid to Chip for India’s AI Data Centers - CXOToday.com",
+      "title_zh": "Delta DC SPACE 2026 Mumbai: Grid to Chip for India’s AI Data Centers - CXOToday.com",
+      "summary_zh": "Delta DC SPACE 2026 Mumbai: Grid to Chip for India’s AI Data Centers CXOToday.com",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-21",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUlabmlIV0JoVUZzZTdQbUoxVTJaSnA5VEFnZUo4M1JjMjVvamhnMlM2TFNQX3FQVmVoQWNzM2NYR3NJMEtOeGpBdTV2MVZfbkJwUExoODZoX1lRYk43UGRuY3NidGNiZzJvMEVOalh0NVM4UG9uZWRYTF9TbkJZNElPeENCSkU0Q204d1lHTnNFaExfel9UbDRjNXRYQXpTVDcyeVh3?oc=5"
+    },
     {
       "id": "39e982c0487b609a9fc8",
       "title": "In-Row Power Distribution Cabinets Market Growth Supported by High-Density Data-Center Builds Through 2035 - News and Statistics - IndexBox",
@@ -12,6 +108,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWxRcEtSY3VZSzdhS3lrZTE2TGJFMk1YMGtQX2EzNThHUEI0Q0JWcjEzMWVuVC1TQVNBLXFobEtSNFplZy1WNTZjQUNFVEl5dF92dDZaQlBnZXBjM3Z0QjFpUm90MTAwZy1xQXpFUk5hWlBCVUVjY1ZBVF9RQmpNZ3N1WjN5eEU3SXA0dk9yZ3JLRFNESGJVSWZ4N0s0bGNiY0xsYXRaVWwxNG9WcUxjdjY3NjYzMFRlelo3Z1locHFCcC1ob0w3WnhPa2RncW4xMERSTmFpcDdUZG4yc3RWSA?oc=5"
+    },
+    {
+      "id": "b09232e370d67f936f20",
+      "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+      "title_zh": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+      "summary_zh": "A constant surprise",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-20",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/"
     },
     {
       "id": "49f5d68ba4accd566391",
@@ -36,6 +144,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU0zTlNZcXdmNkNuV0E4UlFvNmwzdU8zQU5HdUkzOVlINHF4WFFWQ3MxVF8tM3NVMmJyMEhNNmU0QU02ODVINU1hNFJNSFRtaHllc1cxYVJvNUNodERLQk15NEJzbUdNcE9VQ3BJS09DMXVlNXlXOE9xUE1qQmZIbmR3SVNCZw?oc=5"
+    },
+    {
+      "id": "3567e18344ddaceed7e1",
+      "title": "Gulf data centre supply chain localises amid rising equipment lead times - ET Datacenters",
+      "title_zh": "Gulf data centre supply chain localises amid rising equipment lead times - ET Datacenters",
+      "summary_zh": "Gulf data centre supply chain localises amid rising equipment lead times ET Datacenters",
+      "source": "Google News - UPS power",
+      "published": "2026-12-19",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQenFBZUFjeUZLSnhPTk54amNNX2ZTcE1Wc0xFOXlXNEoxYlVZNFpZWm5rdzNCS0RLVnNnbEppeWdCMnJRc0dlbUdKbEdWajYtZWt0MVVOeFdWRUV1Z21XMGpfY295OXlhbGowUUVuZDZfeUxHZHpqTmltWHB4NV9Kd0tUeHVzaFJOU2o4eVpBeVA0MndNSzZGdVFQMEdNdG14TFhMZG9CRGxiMjB5Q1J6TlU5NHJ5YWhOMGNFMTBhaS1CT3JWM0pXZzJKczhyRDlIWjh5WVFMdGwxbEZfWHk5NV9pUlllTGNYTnhkTEE1WUdyYmwzbVh4b3lR0gH_AUFVX3lxTE5iZlB4dm5UdVNMREs4LWs4aXZsYVAtcGREcWxLRFJMUXRoZGF1VDlQX2NCem9zNU9GNTN0QzF5ZVJHcHRXU3k3SEl0djVaX3VmZl9EZkhBNGdGTTFqWF9YbkNTTmM1THdJeTFuNmd2X2JMcEJZYjI5MGZGSXFZbXVyRllPT2hodFVPeEh6U3hKMFloM25RX2ItU05DakdKQ1RJRFVQY2F4RjFaMXlCME1acWxlcVl4ZUtYTGMwM25YOG1VY01iX0ZGOHhucnZFM2hHWkUxV0g3VldtdlFxZ09RVUVMa19nRjEtenBJNC1NMEVoSEQ0OVhOUFNLNzduUQ?oc=5"
     },
     {
       "id": "4093dbde14296ac3d184",
