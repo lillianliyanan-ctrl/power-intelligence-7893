@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-22 13:39 UTC",
+  "updated_at": "2026-12-23 13:17 UTC",
   "articles": [
+    {
+      "id": "f9feceb7840f975f99d4",
+      "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "title_zh": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "summary_zh": "First phase of the project will have a capacity of 135MW",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/"
+    },
+    {
+      "id": "c270e7076e75cec19c1d",
+      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "title_zh": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "summary_zh": "First data center outside of Utah",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/"
+    },
+    {
+      "id": "3035b037b6be192c882d",
+      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "title_zh": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "summary_zh": "Unveils new strategy to meet surging demand",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/"
+    },
+    {
+      "id": "86b6285bfc6881fb34be",
+      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "title_zh": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "summary_zh": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/"
+    },
+    {
+      "id": "46d308eedd224809fb0c",
+      "title": "Vertiv: A Sector Discount On A Company Outgrowing Its Own Targets - Seeking Alpha",
+      "title_zh": "Vertiv: A Sector Discount On A Company Outgrowing Its Own Targets - Seeking Alpha",
+      "summary_zh": "Vertiv: A Sector Discount On A Company Outgrowing Its Own Targets Seeking Alpha",
+      "source": "Google News - UPS power",
+      "published": "2026-12-23",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnJvQmlRTXJhZlRBQU1HT3EzcEJlUzFpTFFhSzhrRS1pNzlPa0ZJSXZaVlZIaVNGUzcwZE83WkQxRzBqTW8xcVJ0YU5PRjRPVERUNllmODJPeEpLWHAyN1hTUmlMNXRmWURMRWFPQ0tPZ0hrbWRWM0sySXFrTWR2X2RKbkhhcmNfZGJpbDNPOXFEVlR0OENVTjYyeDlQNDB1Qy13?oc=5"
+    },
+    {
+      "id": "0bd6d8435e7a3311c73a",
+      "title": "FERC approves SPP conditional service enabling early data center grid connection - ET Datacenters",
+      "title_zh": "FERC approves SPP conditional service enabling early data center grid connection - ET Datacenters",
+      "summary_zh": "FERC approves SPP conditional service enabling early data center grid connection ET Datacenters",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-23",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYWZyMUxSNEpGbmxOblR0eTF1MUFiUjBVd193bEJFckIzZlc3RjVZbWZDUUhNRkNhZjVJb2JnOGsxRFRXUE9Sb2M1RnZpSXRYVG1JUzMycWctX0JnRHJheHRZYmpINDczeTFhREh3bWhTYnRzSk1BcHlzM2JvXzJfZTRyVmgxNmZSLW15MjV6ZUMyTmJBZWc1VmhsSUo0OXkxOTM1YTNJT3Z2YVZYS3JUbDdqTFFNSXk5OG9wbjIwTFloMi1PaWxBWXZ5MmJlOV84X1JDS3RhcV9zNTZ1XzJlZXB4RFE2OGVybFdSbUwwVFdnVHNWcjJPak9TVC1XX19mMnFpX19NZzd2UVlWM0JXdkhhX0g0emZ6aXZEZkczTjFfdWdta1owRl9Xb21HbTk1ZktRMThBZ3NWSklwUHNMZdIBigJBVV95cUxPcE8wNEwxVHg4VlZGdEE1d3NQdWJvMkNoajVtQVJWZG5wTlE5SWpDbXpSbE9ZOHQzZXdtTXFBQ2VFRzdHMjhSSGtBOGh1a3VVSlgtS3RmdDYyQ09CbkpmMzA3eGNURzFJQVJoMHlDZkowZzFyaWlwNmVmZzBYbGRzd0ZMN0pJRE1tRHIzeEthUnAxUk9uVFl0VEVBdEhuN0FWa0NZWjJLcVlYS1FRcGRGaFdLcHVvS2syQ1R0VzZ1aWVJNFpNRWtycDUzaFV6M2k2b1Fsam03am10dVFrWXBDdlY3SjBSdjg2ZmVFLV9sd3RNX01rZklqZlNrNDQxM0M0dG9aZjkyNWxqUQ?oc=5"
+    },
     {
       "id": "02eb99fb42fcc3f687fe",
       "title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
@@ -60,6 +132,54 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlNUVHdYZEc1Mi1rM0NRbEpTWHoyV0JaSk5EWUZ0MVFhc3ZRRWJGdFBVdnV1Q0NZN3o4a1BVdmZQS0MwbncwZ2Z3YjhBaHJPaU90a2RZdzZRRVpHUkJncDJGLWJmVGJWUVVqQVJvaURpdjRCdmlQa0toVHVqWGhwdGZpMFllM20xSU1NOWc2VU9OUVV5UHhscnBSNmdSaWp4X0hibGRUUzJtSzJtVzk0TmZMRFpiQQ?oc=5"
+    },
+    {
+      "id": "7d08a607c97583de971f",
+      "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "title_zh": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "summary_zh": "The power plant is expected to total 150MW at full capacity",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-22",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/"
+    },
+    {
+      "id": "5932dd94a5827cc59a29",
+      "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+      "title_zh": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+      "summary_zh": "Could be announced as early as Thursday",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-22",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/"
+    },
+    {
+      "id": "04c72a46acb5af85d19a",
+      "title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "title_zh": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "summary_zh": "Firm is building data center for neocloud Nebius",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-22",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/"
+    },
+    {
+      "id": "cab725e37a43a746fd0d",
+      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "title_zh": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "summary_zh": "Number could in fact be much bigger",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-22",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/"
     },
     {
       "id": "ea3ebc119775a6c9cd09",
@@ -588,6 +708,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSjVBQy1ZQWF0bE5NRVQ0dHRKdVozSVFYOC1Cd3ZVM2RLbWRPcDRGMkJ6enNrWU1ZZzZDSVRCOE1MMG00SFBBUUhBTDI2SUpsVzZEd2dtaENsUjdSQ3VLajVHM2RlbzQ2cFk1Q2JpS2k4WTdabDhXVkJraDh3aTZGTFlTMlJQV25mcmJEazhXMEZiMVRvajVDcXNUS2VfbVI5LUZVZUpDYUUzNUhnYzFrRzVwa3pjV3hTLW92ajg5V25kdFZKRktoRmRLZXhqeENuNUJQUGtSVDBPaXNvNW4yM2ZPTERRNGVaUmZGdHRqTTVjTlNZem5CemN5bVNGVTRNUEdNWnpCTjJudndKa29z0gGPAkFVX3lxTE1KNUFDLVlBYXRsTk1FVDR0dEp1WjNJUVg4LUJ3dlUzZEttZE9wNEYyQnp6c2tZTVlnNkNJVEI4TUwwbTRIUEFRSEFMMjZJSmxXNkR3Z21oQ2xSN1JDdUtqNUczZGVvNDZwWTVDYmlLaThZN1psOFdWQmtoOHdpNkZMWVMyUlBXbmZyYkRrOFcwRmIxVG9qNUNxc1RLZV9tUjktRlVlSkNhRTM1SGdjMWtHNXBremNXeFMtb3ZqODlXbmR0VkpGS2hGZEtleGp4Q241QlBQa1JUME9pc281bjIzZk9MRFE0ZVpSZkZ0dGpNNWNOU1l6bkJ6Y3ltU0ZVNE1QR01aekJOMm52d0prb3M?oc=5"
+    },
+    {
+      "id": "262651a547c15e1b1647",
+      "title": "Data Center UPS Market Report 2026-2031, by Type, End User, Geo - MarketsandMarkets",
+      "title_zh": "Data Center UPS Market Report 2026-2031, by Type, End User, Geo - MarketsandMarkets",
+      "summary_zh": "Data Center UPS Market Report 2026-2031, by Type, End User, Geo MarketsandMarkets",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-18",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSGktWDRxa3VuOG9aLXpQRG5HSi1RbUpnbzhJTy1STFJrcGJjOWlEeFJYTlp6TnpCenhTazBDeGtWU1VhNjUxUnQwRnkzYzQ0NUJOS25uQW9rVUxneFZkNGVYQXBCRjJQM3RNMTR0c0VPb3E0TXFHZjdvMzc1S1NGNXVrSkNBcGJNcmNUdG5odw?oc=5"
     },
     {
       "id": "4673da4e95b5d6ad8494",
@@ -5863,121 +5995,6 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2FLam1FMnlNNjZyMnVnTnI3RlQ5a2xJUWZGNE1tQlhuc2Joa1ZTM0VHQi1HUVBoZ094LUFHN3BlcmZNTGQ5SmZwT3c3WFNKMzJKODZJaWJad0FqZGJta3Jndmt5ZzJBeFRHbFdnN3F5WWJlVzZucG91NkFkc3ludHhncGRnQklqYjhEd1Jwa1FfTzNZbzBYdzdVM2VGaUI5Mk1HZHE1eUVHQWdneWNKbA?oc=5"
-    },
-    {
-      "id": "news-20261114-06",
-      "title_zh": "中国800MW AI园区首期120MW投入运行的报道",
-      "summary_zh": "Tom’s Hardware报道中国一处规划800MW的AI数据中心园区首期120MW已建成，项目结合风电、储能和800V DC；有关成本优势的说法仍需独立验证。",
-      "source": "Tom’s Hardware",
-      "published": "2026-11-09",
-      "topic": "800V DC",
-      "why_it_matters": "大规模AI园区尝试将电源架构、储能和建设周期整体优化；成本数据应谨慎比较。",
-      "strategic_question": "800V DC与储能集成的经验能否下沉到中型数据中心？",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/china-builds-massive-800-megawatt-ai-data-center-campus-to-rival-us-stargate-project-galaxy-campus-delivers-first-120-megawatts-in-a-year-at-one-fifth-the-cost"
-    },
-    {
-      "id": "428e5fecbcecc35c270a",
-      "title": "Vertiv: The 50% Fall Isn't Enough (NYSE:VRT) - Seeking Alpha",
-      "title_zh": "Vertiv: The 50% Fall Isn't Enough (NYSE:VRT) - Seeking Alpha",
-      "summary_zh": "Vertiv: The 50% Fall Isn't Enough (NYSE:VRT) Seeking Alpha",
-      "source": "Google News - UPS power",
-      "published": "2026-11-09",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0RoMktEaURkNnppT1Y0bzY1ay1kdFVlV3M5QnJnUWpVX2F5bFVRczlSMXdXY0x1dTc3OFJaRVdYbjFONlpwcjVabmxLdGlRZ2ZGNDc5ZTE1eXdicTYtUUx3VmthRW5tTlVzLVhwX1I2bzBzTE0zM2FmSmpZRFZVcnZkTm5aQQ?oc=5"
-    },
-    {
-      "id": "e63fced54c90e7956548",
-      "title": "AI Data Center Spending Surges in 2026: Dell, NVIDIA, HPE, Cisco and Storage Vendors Target Channel Revenue Growth - InfotechLead",
-      "title_zh": "AI Data Center Spending Surges in 2026: Dell, NVIDIA, HPE, Cisco and Storage Vendors Target Channel Revenue Growth - InfotechLead",
-      "summary_zh": "AI Data Center Spending Surges in 2026: Dell, NVIDIA, HPE, Cisco and Storage Vendors Target Channel Revenue Growth InfotechLead",
-      "source": "Google News - UPS power",
-      "published": "2026-11-09",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM2E1MU5wWks0Y0tHTnBEeThvVWtHZlVvNUZfakVwMENVdHAzOGY0aXBEU3I0d3dSVEkzMEY1bEVXMXdKRXBiRDBmR0E3QVdRNlMwOEdDdmRXN2V5ZzFnSEdjMEFqYlEyMFhwa0xIRl91VXJIbEF4M3FxeE54cjJtbGdoU1IxNGdwUVBlMUJFOWxEYUszTmlmRlZ3dFV3SE9aZjZXd1hHWVZBal9aTFpVYTRMQ2lHZkZ2YmRFQ05NcmpLV1diMjlTNEtGMFpuN0ZzdERibFNiNUlVOGk4TjJiMWw1N3R4c200cllGZtIB7AFBVV95cUxOM2E1MU5wWks0Y0tHTnBEeThvVWtHZlVvNUZfakVwMENVdHAzOGY0aXBEU3I0d3dSVEkzMEY1bEVXMXdKRXBiRDBmR0E3QVdRNlMwOEdDdmRXN2V5ZzFnSEdjMEFqYlEyMFhwa0xIRl91VXJIbEF4M3FxeE54cjJtbGdoU1IxNGdwUVBlMUJFOWxEYUszTmlmRlZ3dFV3SE9aZjZXd1hHWVZBal9aTFpVYTRMQ2lHZkZ2YmRFQ05NcmpLV1diMjlTNEtGMFpuN0ZzdERibFNiNUlVOGk4TjJiMWw1N3R4c200cllGZg?oc=5"
-    },
-    {
-      "id": "0b162a2d6ef53b62bf56",
-      "title": "AC Power Conditioners Market To 2035: Data Center Demand and Grid Variability Support Growth - News and Statistics - IndexBox",
-      "title_zh": "AC Power Conditioners Market To 2035: Data Center Demand and Grid Variability Support Growth - News and Statistics - IndexBox",
-      "summary_zh": "AC Power Conditioners Market To 2035: Data Center Demand and Grid Variability Support Growth - News and Statistics IndexBox",
-      "source": "Google News - UPS power",
-      "published": "2026-11-09",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVjZidWJxNndrdGtob0R2eFJOSFlNazQ5RTMtSGFsTWw0bGlKRXdiWDNkNURPUVpKQ19mWS1RWVJwQTdDUjhPcmk5YURBazU5dHVqMVd0NWlyQ3BFZ1RFMTF6VnNaNmFKOG90emk3UWJhaEppQUpUb2lGd0RRRDBFc3Z6NlltdXpVdmx4a0FGTTE3bmZMVWt1TENsWVVmZThIakNUajRCcVRDY3JMOWVkVDZjcVNhZ25PNGNhcTAyeXV1RmZwX2RwX1R3?oc=5"
-    },
-    {
-      "id": "e56eb4b3c2a83384215a",
-      "title": "China builds massive 800-megawatt AI data center campus to rival US Stargate project — Galaxy campus delivers first 120 megawatts in a year at one-fifth the cost - Tom's Hardware",
-      "title_zh": "China builds massive 800-megawatt AI data center campus to rival US Stargate project — Galaxy campus delivers first 120 megawatts in a year at one-fifth the cost - Tom's Hardware",
-      "summary_zh": "China builds massive 800-megawatt AI data center campus to rival US Stargate project — Galaxy campus delivers first 120 megawatts in a year at one-fifth the cost Tom's Hardware",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-09",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNclZHa3hJYlZSZi1nM0tHY3JnbEtzS3hMbTJ3SzVkLXczbTN2bG56QlFBWGFrM2dzdm1pMVhxaU1vR0pzU1RsSGk0RkQ5bWlBY0dRLUFLWHVaZnptbnJtaFVmYmZPUm5TeE42ZEowOE9vRm1xTzdPMXBvWjhMbW5RMEItTGpibldJZnl2YjdlQ19KcDdoWHVhNHA3QXN3TUF6M21NSHJ4R2poRV9jR2IxanlfMXdxNy1ucFh0Y2JzRDAyMmdUSWdwSFd3WEs2LUxTYWVoOXdzaHpwX215d1l3aW9DQkRwY1NZTHJGbEJvV3F5MWRFc1paVnJ2eGlOeUhOeFJCX1Z1WW9jdmZHLWJOMmoxbHV6cTFfLUp1WDNCck1jaVpWakJ4OWZEYm9hSXJyQklZT2JrTW00bVk?oc=5"
-    },
-    {
-      "id": "cc4dece9b8d6b718528e",
-      "title": "China plans 800MW AI data center campus with wind power, batteries and 800V DC - Mezha.net",
-      "title_zh": "China plans 800MW AI data center campus with wind power, batteries and 800V DC - Mezha.net",
-      "summary_zh": "China plans 800MW AI data center campus with wind power, batteries and 800V DC Mezha.net",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-09",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVGlfTEtkb0VpM0pmRWRNMUkyOVFPZ042S1JDRmw0THFnN3VfX2Zha0VoRTNrd2xQaFFWUV9aTlM3cThFUXBlZmpuUW5ONXJJT2NNd1RvY0Yyd1loZUFZR04zdmZvTVZmYnN1aXZiNkRyOXZfZ0lwQVIxYWpGQzZTaWtn?oc=5"
-    },
-    {
-      "id": "news-20261114-07",
-      "title_zh": "施耐德发布面向模块化AI工厂的RapidScale参考设计",
-      "summary_zh": "Schneider Electric推出RapidScale Modular Data Center Reference Design 115，面向NVIDIA Vera Rubin平台；公司引用研究称预制白空间模块可将现场安装时间减少80%。",
-      "source": "Schneider Electric",
-      "published": "2026-10-21",
-      "topic": "Prefab",
-      "why_it_matters": "预制化竞争重点由设备交付延伸到经过验证的模块化设计和项目周期；80%是特定研究情境下的指标。",
-      "strategic_question": "中端UPS组合如何更好地嵌入标准化Prefab设计而非仅作为单机销售？",
-      "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-unveils-new-prefabricated-reference-design-engineered-for-modular-ai-factories-6ad897b234aa2622b80876bf/"
-    },
-    {
-      "id": "news-20261114-08",
-      "title_zh": "NVIDIA提出欧洲AI工厂能效与用水优化方案",
-      "summary_zh": "NVIDIA宣布欧洲合作生态采用DSX技术，声称特定设计可降低冷却用水，并在相同AI产出下降低最多30%的电力需求；这些属于公司公布的设计目标或测算。",
-      "source": "NVIDIA",
-      "published": "2026-10-21",
-      "topic": "Cooling",
-      "why_it_matters": "AI基础设施效率的竞争逐渐从单设备效率转向系统级能耗和冷却协同。",
-      "strategic_question": "UPS效率指标之外，是否需要建立更能体现客户总体能耗价值的产品论证？",
-      "url": "https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx"
-    },
-    {
-      "id": "news-20261114-10",
-      "title_zh": "施耐德联合Wärtsilä提出美国数据中心Generator-to-Chip方案",
-      "summary_zh": "Schneider Electric、Wärtsilä和Stanley Consultants提出协调现场发电、电力基础设施及工程实施的交付模式，以缩短美国数据中心获得可用电力的时间。",
-      "source": "Schneider Electric",
-      "published": "2026-09-30",
-      "topic": "Grid",
-      "why_it_matters": "客户价值可能从设备采购转向发电、配电、控制和IT负载的一体化交付，合作伙伴生态的重要性上升。",
-      "strategic_question": "北美中型数据中心是否会出现更多自备电源与UPS协同的标准化需求？",
-      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-w%C3%A4rtsil%C3%A4-and-stanley-consultants-launch-coordinated-approach-for-faster-u-s-data-center-power-delivery-6abd4b475b7ed7308c085a71/"
-    },
-    {
-      "id": "news-20261114-09",
-      "title_zh": "施耐德推出2至2.5MW预制电力模块",
-      "summary_zh": "Schneider Electric发布基于Galaxy VXL UPS的预制Power Modules和Power Skids，提供2MW、2.25MW及2.5MW配置，先在欧洲推出并计划扩展至北美。",
-      "source": "Schneider Electric",
-      "published": "2026-09-16",
-      "topic": "Prefab",
-      "why_it_matters": "标准化电力模块与UPS产品组合绑定，有利于缩短项目设计和部署周期；对产品路线图和工厂交付模式具有直接参考价值。",
-      "strategic_question": "北美Mid-Market客户需要的是单台UPS灵活配置，还是预验证的整体电力模块？",
-      "url": "https://www.se.com/uk/en/about-us/newsroom/news/press-releases/Schneider-Electric-Expands-AIReady-Infrastructure-Portfolio-with-NextGeneration-Prefabricated-Power-Modules-6aaa55c64b36e465d50fc760/"
     }
   ]
 }
