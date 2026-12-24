@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-23 13:17 UTC",
+  "updated_at": "2026-12-24 13:26 UTC",
   "articles": [
+    {
+      "id": "acd7e0d01c78c44db285",
+      "title": "Out now: The End of Year Supplement 2026",
+      "title_zh": "Out now: The End of Year Supplement 2026",
+      "summary_zh": "Reflecting on a tumultuous 12 months for the data center sector",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-24",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/"
+    },
+    {
+      "id": "20e51ef76e77710cd866",
+      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "title_zh": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "summary_zh": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-24",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/"
+    },
+    {
+      "id": "87e061007518f79687d9",
+      "title": "Sponsored: Data center safety: AI infrastructure risks",
+      "title_zh": "Sponsored: Data center safety: AI infrastructure risks",
+      "summary_zh": "Explore how interconnected electrical, cooling, fire and cybersecurity risks are reshaping AI data center safety",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-24",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/"
+    },
     {
       "id": "f9feceb7840f975f99d4",
       "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
@@ -72,6 +108,66 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYWZyMUxSNEpGbmxOblR0eTF1MUFiUjBVd193bEJFckIzZlc3RjVZbWZDUUhNRkNhZjVJb2JnOGsxRFRXUE9Sb2M1RnZpSXRYVG1JUzMycWctX0JnRHJheHRZYmpINDczeTFhREh3bWhTYnRzSk1BcHlzM2JvXzJfZTRyVmgxNmZSLW15MjV6ZUMyTmJBZWc1VmhsSUo0OXkxOTM1YTNJT3Z2YVZYS3JUbDdqTFFNSXk5OG9wbjIwTFloMi1PaWxBWXZ5MmJlOV84X1JDS3RhcV9zNTZ1XzJlZXB4RFE2OGVybFdSbUwwVFdnVHNWcjJPak9TVC1XX19mMnFpX19NZzd2UVlWM0JXdkhhX0g0emZ6aXZEZkczTjFfdWdta1owRl9Xb21HbTk1ZktRMThBZ3NWSklwUHNMZdIBigJBVV95cUxPcE8wNEwxVHg4VlZGdEE1d3NQdWJvMkNoajVtQVJWZG5wTlE5SWpDbXpSbE9ZOHQzZXdtTXFBQ2VFRzdHMjhSSGtBOGh1a3VVSlgtS3RmdDYyQ09CbkpmMzA3eGNURzFJQVJoMHlDZkowZzFyaWlwNmVmZzBYbGRzd0ZMN0pJRE1tRHIzeEthUnAxUk9uVFl0VEVBdEhuN0FWa0NZWjJLcVlYS1FRcGRGaFdLcHVvS2syQ1R0VzZ1aWVJNFpNRWtycDUzaFV6M2k2b1Fsam03am10dVFrWXBDdlY3SjBSdjg2ZmVFLV9sd3RNX01rZklqZlNrNDQxM0M0dG9aZjkyNWxqUQ?oc=5"
+    },
+    {
+      "id": "1f1380e8a049296ab152",
+      "title": "The 100-hour threshold",
+      "title_zh": "The 100-hour threshold",
+      "summary_zh": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/"
+    },
+    {
+      "id": "a98f95dc745b203e5e05",
+      "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+      "title_zh": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+      "summary_zh": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/"
+    },
+    {
+      "id": "3410fa48f9c3153fc3a1",
+      "title": "Data center contractors aren’t short on work, they’re short on visibility",
+      "title_zh": "Data center contractors aren’t short on work, they’re short on visibility",
+      "summary_zh": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/"
+    },
+    {
+      "id": "1ebea2d7bb2831661ecb",
+      "title": "Humain signs deals for AI data center power infrastructure",
+      "title_zh": "Humain signs deals for AI data center power infrastructure",
+      "summary_zh": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/"
+    },
+    {
+      "id": "b0395a47a5ce6a25c83f",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "title_zh": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "summary_zh": "Will spend up to $6.1bn on the project",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-23",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/"
     },
     {
       "id": "02eb99fb42fcc3f687fe",
@@ -5899,102 +5995,6 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVll3VmEwY0cxZkQ4R0VPOWdHZXk0OENUUC1DOXVrNXU2YjAxeGJkM1dSRU9nUlpFall1YUdzUEt2MzRLYTR2SjhlMjFJOFBRaE9xaUR5UFZPRkUzaTJoWm02NGR0MmVVY01VdzZ1ZHpPVWFiN2piWWNnN3pkOU4zMXg0WGtoVGt2ZHNsQWtVY1Q4WWZXZHZ1RUdtSkp6dG93MURqOGlHRQ?oc=5"
-    },
-    {
-      "id": "f9e4e9d6c7535af8469f",
-      "title": "Vertiv Stock: $375 Bull vs $180 Bear After 36% Drop - FinanceFeeds",
-      "title_zh": "Vertiv Stock: $375 Bull vs $180 Bear After 36% Drop - FinanceFeeds",
-      "summary_zh": "Vertiv Stock: $375 Bull vs $180 Bear After 36% Drop FinanceFeeds",
-      "source": "Google News - UPS power",
-      "published": "2026-11-11",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zODU5QkptbXVVeWFlU0lJS0VtdUs3VWoyWDhFN3hjazVweUEzR1RQV1FEYmNmVnFiWHh1SXAxYWdqTHhIS1I1MkctaGRzenNwSXlqTWJDTUJmRnl2V29DQWpZNmw0UjQzRGVxMTdSZ3lVd3VNWkFFWUZBcw?oc=5"
-    },
-    {
-      "id": "688136255d9a535e50e5",
-      "title": "Delta Unveils 'From-Grid-to-Chip' Cooling Innovations for AI Infrastructure and for New 800 VDC, ±400 VDC Architectures at SC26 - StreetInsider",
-      "title_zh": "Delta Unveils 'From-Grid-to-Chip' Cooling Innovations for AI Infrastructure and for New 800 VDC, ±400 VDC Architectures at SC26 - StreetInsider",
-      "summary_zh": "Delta Unveils 'From-Grid-to-Chip' Cooling Innovations for AI Infrastructure and for New 800 VDC, ±400 VDC Architectures at SC26 StreetInsider",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-11",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNk9DOVFtTkZLcFZnOWhiMHBlMEs2dDhEY0dqSGZYaXEyMWhPQV8wRnR1a3JPOHVnSzlVRXZhOENScFJ3YW5MenlvNnRTbHlQMGp6S0tDMENSYUlIOTk5eHFzV3lpU21DYWNuWnJ6RjlrVDd3dXRDekJmQ2RvUUhvQWsxSE8xTmZmWnNyblQzWUFXX1piOWltY0c4S19pWUVYa3ctdzJSclM4WHBfMXVIYXVzQ3NoNzFsYmhqemhZUmcwMmtVUE4tb1JRbFhtWUItbGZOQTZvRXpHbEZMb2xSZkdCVjhldjVaS3doTE1SeXRzbWNOOUZSVjl5LUozQnI2Q09ONWdaNGZyUGZhRFRCNEdFT1N6QlpvMmVoOWJn?oc=5"
-    },
-    {
-      "id": "2ce595a618e07fa20925",
-      "title": "Vertiv stock gets AI demand boost as 800 VDC roadmap takes shape - ad-hoc-news.de",
-      "title_zh": "Vertiv stock gets AI demand boost as 800 VDC roadmap takes shape - ad-hoc-news.de",
-      "summary_zh": "Vertiv stock gets AI demand boost as 800 VDC roadmap takes shape ad-hoc-news.de",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-11",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVHJYZXZsSTBHLWM2dllMUFBFQm9KSGdTSWZxVktwNGxXdjBkbFJGUEY1RWMxTUdXdG00LWJ3MjhjVHVSV3V5Rko5dTk3YUhoYVlvdGlybVR1U09qOEpvSGZkTWNOU09URXU5TlFJN0VOME8xby1rbEhsb09qUVVfckZsbV9UY3otNGltREdORGJmc0NHODhRN0VmZnZ4UldUNndsWi1EdkZlVjNEb29PLU9LTFJHMjRUMWFxNmxMZG9hWXpydEE?oc=5"
-    },
-    {
-      "id": "4737e581852fa5462082",
-      "title": "Eaton Corporation plc (ETN.VI) latest press releases and corporate news - Yahoo Finance UK",
-      "title_zh": "Eaton Corporation plc (ETN.VI) latest press releases and corporate news - Yahoo Finance UK",
-      "summary_zh": "Eaton Corporation plc (ETN.VI) latest press releases and corporate news Yahoo Finance UK",
-      "source": "Google News - UPS power",
-      "published": "2026-11-10",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tNjNrRkJqdGdrZVp3a2piMDBaZlJxZ0ZmQ0VKUGl2SGpYeXhicUtidHhsTm1kOWY1RmV6M2g0LXdTSGc1UzVyZ2NGT092TktjclBDQWZmVUFWRmJ1S1BqRWRBeXZ4bFRu?oc=5"
-    },
-    {
-      "id": "d992ef8b37c294fa4f68",
-      "title": "Battery Banks Market To 2035: Grid Reliability and Renewable Integration Drive Expansion - News and Statistics - IndexBox",
-      "title_zh": "Battery Banks Market To 2035: Grid Reliability and Renewable Integration Drive Expansion - News and Statistics - IndexBox",
-      "summary_zh": "Battery Banks Market To 2035: Grid Reliability and Renewable Integration Drive Expansion - News and Statistics IndexBox",
-      "source": "Google News - UPS power",
-      "published": "2026-11-10",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEZtVmhscG5EdXVIZ3B4eGg2ZThfT3dTMDRGOUJkVW1yUVd2bnBFV0xsRzVnbUl6QUw3WVNoaVBDTFh4aEIwVjNKMGRGdVo2aTFXWGtVc2RVb1hJNlhTaXI5X2hWMFhJN2tabThhaE8td3hSQ2ItdG5ZMnVUa1lzNGRBWFFXR3F2c256VjVpdmhsR1Zka1BaRVRST0pGR0w5WnB4X0ktUEhpTlUtMEZORkRNZXVWTkJqUVFWWHZjWTdCNEJF?oc=5"
-    },
-    {
-      "id": "86d76736b41b30f40979",
-      "title": "Vertiv CEO Sees Faster Pipeline Growth as AI and Cloud Demand Expand - TradingView",
-      "title_zh": "Vertiv CEO Sees Faster Pipeline Growth as AI and Cloud Demand Expand - TradingView",
-      "summary_zh": "Vertiv CEO Sees Faster Pipeline Growth as AI and Cloud Demand Expand TradingView",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-10",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0VrcGs3V25PYU1GYl8wdVhQOXlIcUp0dk9SNXBZaVlocVZod05WcUlJV0VYSlotY2RoV3Fidl93UHZ2TlJFWG1EdEp4ZE1pQXN6ODJQTFU1OGZ0V1RZVURuOWZKeU5JZXRFV0xoWklGYkNQTWVGWGdQNjIzVDU5NnVxN3pDQm5tdnFqWkJJT2RHT3hiVW1YTlg0MFlLRFhMU3plNXV6TWpfT1BmRDFSYWJrU3FDUG53NHlMalplMHZEUUlPMTFCQg?oc=5"
-    },
-    {
-      "id": "1f860121305444dfd07f",
-      "title": "ZTE Powers High Efficiency AIDC with Robust Energy Infrastructure - WebWire",
-      "title_zh": "ZTE Powers High Efficiency AIDC with Robust Energy Infrastructure - WebWire",
-      "summary_zh": "ZTE Powers High Efficiency AIDC with Robust Energy Infrastructure WebWire",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-10",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kZ0tYdFQzcmhhMjdxR2M3YS1obUM5akVvbG9Bdmw5RTh2Q05UVlc2OTVuSV8tWEY3RVJLb2VheWdUTWlGdGl0NWZhV2ktSDZCSUJ1VnhReEhLaHFrZTFDcQ?oc=5"
-    },
-    {
-      "id": "1835fa21c1c26a7d2aab",
-      "title": "ZTE Powers High Efficiency AIDC with Robust Energy Infrastructure - ZTE",
-      "title_zh": "ZTE Powers High Efficiency AIDC with Robust Energy Infrastructure - ZTE",
-      "summary_zh": "ZTE Powers High Efficiency AIDC with Robust Energy Infrastructure ZTE",
-      "source": "Google News - Power infrastructure",
-      "published": "2026-11-10",
-      "topic": "Technology",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2FLam1FMnlNNjZyMnVnTnI3RlQ5a2xJUWZGNE1tQlhuc2Joa1ZTM0VHQi1HUVBoZ094LUFHN3BlcmZNTGQ5SmZwT3c3WFNKMzJKODZJaWJad0FqZGJta3Jndmt5ZzJBeFRHbFdnN3F5WWJlVzZucG91NkFkc3ludHhncGRnQklqYjhEd1Jwa1FfTzNZbzBYdzdVM2VGaUI5Mk1HZHE1eUVHQWdneWNKbA?oc=5"
     }
   ]
 }
