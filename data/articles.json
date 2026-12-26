@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:15 UTC",
+  "updated_at": "2026-12-26 12:36 UTC",
   "articles": [
     {
       "id": "acd7e0d01c78c44db285",
@@ -288,6 +288,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/"
+    },
+    {
+      "id": "8a648592f88c956316c5",
+      "title": "CenterPoint Energy sees $5 billion potential customer savings in South Texas - ET Datacenters",
+      "title_zh": "CenterPoint Energy sees $5 billion potential customer savings in South Texas - ET Datacenters",
+      "summary_zh": "CenterPoint Energy sees $5 billion potential customer savings in South Texas ET Datacenters",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-22",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQ3NCNE5wYWdITWFISUJLc0hRRG1INHdCakJyQ1E4LTNUeWtDanNCZXhMQlllajhoTHpaMkRyX1phTk1jRHpWTm9sVnFETkpFXzVkRjhMYk5JaWJtMi1zOVJSTzhMbUxJMFVzalNwYnYyTnNFX1l5SUs0cUtDU0cwRUF6emw3cFVjcHljTGxKZWtCRTJQTkZXbTcwNUU4WGV6ckE0TG80TEZseGFod0x3TU1sd0k2R3NWZElHT3NTSGFrUHgwa2k4cjJpcHVLNTB1dUtGSF8yOUV5SF9tT3ItMEtQUmJXWWFYaG9xY25UUGloamxwbTlvZ2JUNjktZ9IBgwJBVV95cUxQLXAxLS12UnF4M3paRVpjRGZDcjNpNDZnUnZyXzFJLUxmZ2w0SXRtSTZWaVp2ZWpuSW5jaHJITmJTcUV1VVpHS1Y4aWd5am1lUnlWZTl6Q0s3cDFWLWgwaWlNbk9jdXJrRk5pN1dOeTFOYkl5aXNvWENUTW14VTlEYzduVVNmVFlMQzBBaDNjazFhd2ozS19DTXphWG95VG00TW1ESDB5QUlJNGJzMm9TYS1FOHFjLXNSdk0ydGNuTnU3SU5MYUQwQVNSUDNiNWc0OXdYRUN4VktnRkJMWEFLaFhiOWFKeDZrU2ZHa19aeUhIMjV4YnZGUjNydklEWW5faG9B?oc=5"
     },
     {
       "id": "ea3ebc119775a6c9cd09",
@@ -5983,18 +5995,6 @@
       "why_it_matters": "高压直流与冷却协同设计正在成为设备商的研发方向，但商业化规模与标准化进度仍需跟踪。",
       "strategic_question": "未来五年哪些AI应用会率先采用800V DC，传统AC UPS如何定位？",
       "url": "https://www.prnewswire.com/news-releases/delta-unveils-from-grid-to-chip-cooling-innovations-for-ai-infrastructure-and-for-new-800-vdc-400-vdc-architectures-at-sc26-302935999.html"
-    },
-    {
-      "id": "9a5e68c0d7dbfaba2eca",
-      "title": "Vertiv Holdings Co (VRT) Debuts PowerNexus MV UPS For AI Data Centers - Yahoo Finance",
-      "title_zh": "Vertiv Holdings Co (VRT) Debuts PowerNexus MV UPS For AI Data Centers - Yahoo Finance",
-      "summary_zh": "Vertiv Holdings Co (VRT) Debuts PowerNexus MV UPS For AI Data Centers Yahoo Finance",
-      "source": "Google News - UPS power",
-      "published": "2026-11-12",
-      "topic": "Competitors",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSEN5LVZSNFpmUTh1VElDcHFiZ2JkaWNfZXM3OXFWNEZ3SmE3RUplbFRrWjB0dWhseE5ERk1ZemN4VC1KbWRubmpHNXB6dEg4QjFJNEFtZ3lTaEpYdkxUZjBTWW9Ic0ZTWjg5Y1VyZk83SDdvZEI0Rmo2OERRTDJIekpCeUhXcmtGT3NLTWtTVDR5dWgtVGRRMA?oc=5"
     }
   ]
 }
