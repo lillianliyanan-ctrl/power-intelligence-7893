@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-27 12:48 UTC",
+  "updated_at": "2026-12-28 15:49 UTC",
   "articles": [
+    {
+      "id": "1f60398949473e8b755a",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "title_zh": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "summary_zh": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-28",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/"
+    },
+    {
+      "id": "f42686a1185eb54ccca1",
+      "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "title_zh": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "summary_zh": "Yet to be deployed in live grid operations",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-28",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/"
+    },
     {
       "id": "284032146ba5a597155c",
       "title": "Eaton Corporation plc (ETN) latest stock news and headlines - Yahoo Finance UK",
@@ -72,6 +96,18 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBSV25XQnV2REtzQTdpMmo3Yjk4UUhSNkE4X1RxSnBZd2JHQUp3cDNzM1BTQ21qb3hsUXpJbER3MllrSFFwby1PdkxkdEU4bFZFRGNJZTJLdkpYYVZISXE2cHpSR0VYUTVlU1BBVnJRNXUyZFYtZ3U0bHJ6TGV1bkhDdHhxNklVV0JGNFhfSXhFanhlVEotWQ?oc=5"
+    },
+    {
+      "id": "f257df610f0d15b5262a",
+      "title": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices - EE Times Asia",
+      "title_zh": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices - EE Times Asia",
+      "summary_zh": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices EE Times Asia",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-24",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRV93Q29PbE91QUJxaFRTdklZMG53dlFuZDhMaDJBbkQ5X3lBa2NONVFlRU9mQmw1cXZTMVBQOXhiR3kwTzBjaHd5bGEtOHpLZ0k3VG5VQ1kwUFd3QnBnVEZKTzVVcXc5QUQ5UkJhaGJrNV9ob0JYczRXVDd0X3N2V3lKWUJfSU83NkdjY1h3VF9rT3FsZWlmMEg2ckp0NXlEVTk3N05YN2FfMDNFd0ZMRFhTU2RQdXdtTGRsUHpMWXI?oc=5"
     },
     {
       "id": "f9feceb7840f975f99d4",
@@ -5961,42 +5997,6 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/whitepapers/integrated-data-center-infrastructure/"
-    },
-    {
-      "id": "4868d212c410ba4e8176",
-      "title": "ASIC ambition",
-      "title_zh": "ASIC ambition",
-      "summary_zh": "Startups and hyperscalers alike are making the case for custom silicon",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-13",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/analysis/asic-custom-silicon-amazon-arm-meta/"
-    },
-    {
-      "id": "edcb90ce6218f6a5b66b",
-      "title": "Samsung in talks to acquire data center cooling company Modine Manufacturing - report",
-      "title_zh": "Samsung in talks to acquire data center cooling company Modine Manufacturing - report",
-      "summary_zh": "Company has already acquired FläktGroup",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-13",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/news/samsung-in-talks-to-acquire-data-center-cooling-company-modine-manufacturing-report/"
-    },
-    {
-      "id": "345c5f2806af2de495bd",
-      "title": "PowerBridge breaks ground on gigawatt-scale powered land campus in Texas",
-      "title_zh": "PowerBridge breaks ground on gigawatt-scale powered land campus in Texas",
-      "summary_zh": "First 300MW due live in 2027, ready for others to build on",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-13",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/news/powerbridge-breaks-ground-on-gigawatt-scale-powered-land-campus-in-texas/"
     }
   ]
 }
