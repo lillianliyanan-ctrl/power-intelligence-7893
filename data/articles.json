@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-28 15:49 UTC",
+  "updated_at": "2026-12-29 14:41 UTC",
   "articles": [
+    {
+      "id": "442767cf235e7d5f5ffc",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "title_zh": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "summary_zh": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-29",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/"
+    },
+    {
+      "id": "6493e0092304274558a7",
+      "title": "Bull of the Day: Vertiv (VRT) - Yahoo Finance Singapore",
+      "title_zh": "Bull of the Day: Vertiv (VRT) - Yahoo Finance Singapore",
+      "summary_zh": "Bull of the Day: Vertiv (VRT) Yahoo Finance Singapore",
+      "source": "Google News - UPS power",
+      "published": "2026-12-29",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9samV5bGhVeWxUa0RiVWhOUlA0UXhoZzFSSGhHMnNUNXphNnhkS0ZBX3FHTFZqNzRSS2xQLVVtSzJjdno4UnBXdG1CUlljNS1BWFZIcFVsblNCZUx5WnZxOWhoOVo3RUp4Y1NPTklmQ1JzQU5ITmVr?oc=5"
+    },
+    {
+      "id": "e62d9deb40dae3ac6f37",
+      "title": "Data Center Power Infrastructure Companies Database - Precedence Research",
+      "title_zh": "Data Center Power Infrastructure Companies Database - Precedence Research",
+      "summary_zh": "Data Center Power Infrastructure Companies Database Precedence Research",
+      "source": "Google News - UPS power",
+      "published": "2026-12-29",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUENlZFFtb1NQTUMxMDV1ampBT0RBdnF6Z1p3OFJSUDNqVXRfZzFycUczU0kySy11X3VLSmQ2dC1qbE5iYjd6bzhfRHc5dHpUdFVTMnpOc2lydDFHdWUzSzBYalR2c3VjN2FOcUpKQzlZa0FBb0VfemZxUHR3Zk9taUNiYjl6NmVvMGFDQ3pCNnZIZk52RVE?oc=5"
+    },
     {
       "id": "1f60398949473e8b755a",
       "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
@@ -5962,41 +5998,6 @@
       "why_it_matters": "北美项目决策不仅取决于设备技术，还取决于电网排队、审批和当地社区接受度。",
       "strategic_question": "中端市场是否存在因大型园区接电受限而转向分布式或改造项目的机会？",
       "url": "https://www.datacenterdynamics.com/en/analysis/dcd-connect-virginia-2026-its-all-about-the-power-and-public-perception/"
-    },
-    {
-      "id": "news-20261114-05",
-      "title_zh": "美国数据中心房地产回报领先整体商业地产",
-      "summary_zh": "Oxford Economics指出，美国数据中心在过去三年实现约7.1%的年化回报，高于整体商业地产约2.1%，需求继续向新市场扩展。",
-      "source": "Oxford Economics",
-      "published": "2026-11-13",
-      "topic": "Market",
-      "why_it_matters": "数据中心扩张可能带动二线地区的电力基础设施投资，但房地产回报不直接等于UPS市场增长率。",
-      "strategic_question": "北美哪些新兴地区最值得优先布局渠道与中端UPS产品？",
-      "url": "https://www.oxfordeconomics.com/resource/us-data-center-real-estate-outperforms-as-development-expands-into-new-markets/"
-    },
-    {
-      "id": "d1274ade481bee47bd7b",
-      "title": "DCD Connect Virginia 2026: It’s all about the power (and public perception)",
-      "title_zh": "DCD Connect Virginia 2026: It’s all about the power (and public perception)",
-      "summary_zh": "Midterm election results hang heavy, but speed to power still the focus",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-13",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/analysis/dcd-connect-virginia-2026-its-all-about-the-power-and-public-perception/"
-    },
-    {
-      "id": "c84e6537f6da33ade3b7",
-      "title": "Integrated data center infrastructure",
-      "title_zh": "Integrated data center infrastructure",
-      "summary_zh": "A unified lifecycle framework for cooling, critical power, power generation and building management systems",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-13",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/integrated-data-center-infrastructure/"
     }
   ]
 }
