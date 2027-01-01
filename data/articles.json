@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-31 14:00 UTC",
+  "updated_at": "2027-01-01 14:40 UTC",
   "articles": [
+    {
+      "id": "5811215b050a7a525bee",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "title_zh": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "summary_zh": "Requires $8bn in additional capital spending",
+      "source": "Data Center Dynamics",
+      "published": "2026-12-31",
+      "topic": "Market & Customers",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
+    },
     {
       "id": "92456aefbe9df0731ccb",
       "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
@@ -120,6 +132,30 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUJtRXlpcGQyczJqS3VoSnd6MGdESHRPUlNRVEd0cXVCVUpWanE2TU5iQXNqSDRkQUJLak80b3FfMGViWFlORVE3MU9SQUtZZTJFVnp2bWt4OW9vNnh5NGdDa0Z0WkJaLVZHdktvRlRBQWc4b1hmcFRzNXh2d0Nsb3JGRVBxOG0zbHp3?oc=5"
+    },
+    {
+      "id": "66828ecfd1f03dde8321",
+      "title": "Vertiv and Wingstop have been highlighted as Zacks Bull and Bear of the Day - Yahoo Finance",
+      "title_zh": "Vertiv and Wingstop have been highlighted as Zacks Bull and Bear of the Day - Yahoo Finance",
+      "summary_zh": "Vertiv and Wingstop have been highlighted as Zacks Bull and Bear of the Day Yahoo Finance",
+      "source": "Google News - UPS power",
+      "published": "2026-12-29",
+      "topic": "Competitors",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQk1xNmJxT0cxWjNCV1dqTnFHb3BsTmdPT1phQnJRRGdJUVpIMW5sZE5qM0dvZFpVYXFxLWtkVVRkdko3R1lxZ1BfQ3gtWEkxNy1IUXdxQmk3c043dk5LR1Bvc25OZDlaYUgycVpBQllkSW5WWEx0NkJob1h0bkRrTmxwR1cyaEpCbzEzWVRCeTgwb3VWTE12LVVlLWJvbGh6ZmpyaDBn?oc=5"
+    },
+    {
+      "id": "4d8744e4d9aaf8afba2d",
+      "title": "U.S. Data Center Tracker: Power, Facilities & Growth (2026) - Electric Choice",
+      "title_zh": "U.S. Data Center Tracker: Power, Facilities & Growth (2026) - Electric Choice",
+      "summary_zh": "U.S. Data Center Tracker: Power, Facilities & Growth (2026) Electric Choice",
+      "source": "Google News - Power infrastructure",
+      "published": "2026-12-29",
+      "topic": "Technology",
+      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
+      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acDEzM3A0SWNlUWl6NjN3UXUyZkxpRE9hZ3BtNVJkMUZ2M2dyVWkyQ0RESC1OLWZHY2oxYzlXMW1vSHdXUjNHWjZIMmNLRjhtU2d4dk53?oc=5"
     },
     {
       "id": "1f60398949473e8b755a",
@@ -5964,42 +6000,6 @@
       "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
       "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
       "url": "https://www.datacenterdynamics.com/en/news/developer-westend-real-assets-buys-two-data-centers-in-hamburg/"
-    },
-    {
-      "id": "2f58b746199bb72f7b62",
-      "title": "AirTrunk signs MoU for 1.8GW of data center capacity in Andhra Pradesh, India",
-      "title_zh": "AirTrunk signs MoU for 1.8GW of data center capacity in Andhra Pradesh, India",
-      "summary_zh": "Company targets two projects outside Vizag",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-14",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-mou-for-18gw-of-data-center-capacity-in-andhra-pradesh-india/"
-    },
-    {
-      "id": "5d2cdde38aa57797887f",
-      "title": "European Union offers to build data center for Moldova",
-      "title_zh": "European Union offers to build data center for Moldova",
-      "summary_zh": "The facility would help to protect the personal data of Moldovan citizens from cyberattacks",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-14",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/news/european-union-offers-to-build-data-center-for-moldova/"
-    },
-    {
-      "id": "55441e23711efb14a86a",
-      "title": "Sponsored: When the pressure heats up, what really cools servers down?",
-      "title_zh": "Sponsored: When the pressure heats up, what really cools servers down?",
-      "summary_zh": "Demand is leading to cooling constraints across the data center. Joint ventures and more sustainable chillers could provide the long-term answer",
-      "source": "Data Center Dynamics",
-      "published": "2026-11-14",
-      "topic": "Market & Customers",
-      "why_it_matters": "待分析：请结合客户需求、竞争和产品组合评估。",
-      "strategic_question": "这条变化对北美 Mid-Market 3-Phase UPS 的影响是什么？",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/when-the-pressure-heats-up-what-really-cools-servers-down/"
     }
   ]
 }
